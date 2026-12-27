@@ -1,55 +1,59 @@
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
+using MonoRC.Scenes;
 
 namespace MonoRC;
 
-public class MonoRCGame : Microsoft.Xna.Framework.Game
+public class MonoRCGame : Game
 {
-    private GraphicsDeviceManager _graphics;
-    private SpriteBatch _spriteBatch;
+    private readonly GraphicsDeviceManager _graphics;
+    private TrackPreviewScene _preview;
+    private KeyboardState _previous;
 
     public MonoRCGame()
     {
-        _graphics = new GraphicsDeviceManager(this);
+        _graphics = new GraphicsDeviceManager(this)
+        {
+            GraphicsProfile = GraphicsProfile.HiDef,
+            PreferredBackBufferWidth = 1280,
+            PreferredBackBufferHeight = 720,
+            PreferMultiSampling = true
+        };
         Content.RootDirectory = "Content";
         IsMouseVisible = true;
-    }
-
-    protected override void Initialize()
-    {
-        // TODO: Add your initialization logic here
-
-        base.Initialize();
+        Window.AllowUserResizing = true;
     }
 
     protected override void LoadContent()
     {
-        _spriteBatch = new SpriteBatch(GraphicsDevice);
-
-        // TODO: use this.Content to load your game content here
+        _preview = new TrackPreviewScene(GraphicsDevice, Content);
     }
 
     protected override void Update(GameTime gameTime)
     {
-#if !__IOS__
-        // Exit the game if the Back button (GamePad) or Escape key (Keyboard) is pressed.
-        // (iOS does not allow programmatically closing an app.)
-        if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || Keyboard.GetState().IsKeyDown(Keys.Escape))
+        var keyboard = Keyboard.GetState();
+        if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || keyboard.IsKeyDown(Keys.Escape))
             Exit();
-#endif
-
-        // TODO: Add your update logic here
-
+        bool Pressed(Keys key) => keyboard.IsKeyDown(key) && _previous.IsKeyUp(key);
+        if (Pressed(Keys.Space)) _preview.Paused = !_preview.Paused;
+        if (Pressed(Keys.C)) _preview.NextCamera();
+        if (Pressed(Keys.R)) _preview.Reset();
+        _preview.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
+        Window.Title = $"MonoRC | Drift Race Track | {_preview.ShotName} | {(_preview.Paused ? "Pausa" : "Preview")} | Espaço: pausa · C: câmera · R: reiniciar";
+        _previous = keyboard;
         base.Update(gameTime);
     }
 
     protected override void Draw(GameTime gameTime)
     {
-        GraphicsDevice.Clear(Color.CornflowerBlue);
-
-        // TODO: Add your drawing code here
-
+        _preview.Draw();
         base.Draw(gameTime);
+    }
+
+    protected override void UnloadContent()
+    {
+        _preview?.Dispose();
+        base.UnloadContent();
     }
 }
