@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "dodge-challenger-concept2006",
+  "name": "DodgeChallengerConcept2006",
+  "displayName": "2006 | Dodge Challenger Concept",
+  "title": "2006 | Dodge Challenger Concept",
+  "author": "kevin (\u30b1\u30d3\u30f3)",
+  "sourceUrl": "https://skfb.ly/pRDry",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "2006 | Dodge Challenger Concept",
+    "author": "kevin (\u30b1\u30d3\u30f3)",
+    "sourceUrl": "https://skfb.ly/pRDry",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/DodgeChallengerConcept2006_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.6942004859447479,
+    "length": 1.5820424556732178,
+    "height": 0.3995860405266285,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.34710022807121277,
+        0.34710025787353516
+      ],
+      [
+        -0.8181012868881226,
+        0.7639411687850952
+      ],
+      [
+        0.05964524671435356,
+        0.45923128724098206
+      ]
+    ],
+    "space": "front +Y, ground z=0, wheelbase = 1",
+    "sourceFrame": {
+      "widthAxis": "-x",
+      "frontAxis": "-y",
+      "upAxis": "+z"
+    }
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.33668723568320275,
+    "segmentHalfLengthNormalized": 0.45433399215340614,
+    "centerForwardOffsetNormalized": -0.027080059051513672,
+    "centerSideOffsetNormalized": 1.4901161193847656e-08,
+    "heightNormalized": 0.3995860405266285,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.005,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests and binds to no chassis."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 3,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "CarPaint",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null,
+        "paintColorSrgb": "#B01218",
+        "paintNote": "User chose red paint replacing the silver material color (carskin_d absent from source download); black hood stripes, grille, lights, plate and trim preserved."
+      },
+      {
+        "name": "CarPaint_Stripe",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "ext_plastic_blk",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "black",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "challenger_grille",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "vp_dge_challenger_06_grill.png.001"
+      },
+      {
+        "name": "Material.002",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "vp_dge_challenger_06_grill.png.002"
+      },
+      {
+        "name": "lights_chrome",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_d.png"
+      },
+      {
+        "name": "Ext_Windowmask",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "gls_clear",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "ext_chrome",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "lights_red",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_red.png"
+      },
+      {
+        "name": "mirror1",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "GLS_Window",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "GLS_Windscreen",
+        "atlasTile": [
+          5,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Badging_CHROME",
+        "atlasTile": [
+          6,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "trim_d.png.001"
+      },
+      {
+        "name": "lights_orange",
+        "atlasTile": [
+          7,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_orange.png"
+      },
+      {
+        "name": "Under",
+        "atlasTile": [
+          0,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "UNDER_D.png"
+      },
+      {
+        "name": "Badging",
+        "atlasTile": [
+          1,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "trim_d.png"
+      },
+      {
+        "name": "iv_drawable_material",
+        "atlasTile": [
+          2,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Plate",
+        "atlasTile": [
+          3,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "Plate_D.png"
+      }
+    ],
+    "liveries": [],
+    "textureOriginSummary": {
+      "manual-reproduction": 3,
+      "source-color": 8,
+      "source-texture": 9
+    },
+    "paintOverride": {
+      "material": "CarPaint",
+      "colorSrgb": "#B01218",
+      "textureOrigin": "manual-reproduction",
+      "note": "User chose red paint replacing the silver material color (carskin_d absent from source download); black hood stripes, grille, lights, plate and trim preserved."
+    }
+  }
+}

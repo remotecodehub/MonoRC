@@ -1,0 +1,150 @@
+{
+  "source": "/Users/weslley/Cars/Ford_Torino_500_Station_Wagon_1971/Ford_Torino_500_Station_Wagon_1971.obj",
+  "name": "FordTorino500StationWagon1971",
+  "objects_total": 1,
+  "polygons_total": 412675,
+  "removed": {},
+  "kept_objects": 1,
+  "kept_polygons": 358710,
+  "stripped_faces": {
+    "wheels_brakes": 35158,
+    "interior": 18807
+  },
+  "source_frame": {
+    "widthAxis": "-x",
+    "frontAxis": "-z",
+    "upAxis": "-y"
+  },
+  "source_wheelbase": 295.84822810358474,
+  "source_front_axle": 170.36833632139513,
+  "source_rear_axle": -125.4798917821896,
+  "source_ground": -9.475666047364939e-06,
+  "source_front_axle_y": -170.36833632139513,
+  "source_rear_axle_y": 125.4798917821896,
+  "source_ground_z": 9.475666047364939e-06,
+  "final_polygons": 42422,
+  "normalized_bounds": [
+    [
+      -0.3144592344760895,
+      0.31445780396461487
+    ],
+    [
+      -0.9039783477783203,
+      0.7794526815414429
+    ],
+    [
+      0.0,
+      0.4453657865524292
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.6289170384407043,
+    "length": 1.6834310293197632,
+    "height": 0.4453657865524292
+  },
+  "atlas_materials": [
+    "chrome",
+    "clearglass",
+    "carpaint",
+    "black",
+    "orangeglass",
+    "windowglass",
+    "mirror",
+    "redglass",
+    "interior",
+    "carpaint_second",
+    "tire",
+    "Material__2",
+    "Material__1",
+    "Material__3",
+    "Material__4"
+  ],
+  "runtime_vertices": 148518,
+  "runtime_triangles": 49506,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.3050247636437416,
+    "segmentHalfLengthNormalized": 0.53669075101614,
+    "centerForwardOffsetNormalized": -0.06226283311843872,
+    "centerSideOffsetNormalized": -7.152557373046875e-07,
+    "heightNormalized": 0.4453657865524292,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "texture_refresh": {
+    "force_load": {
+      "forced_loaded": [],
+      "still_missing": [
+        "Render Result"
+      ],
+      "indexed_files": 0
+    },
+    "atlas_origins": {
+      "chrome": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "clearglass": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "carpaint": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "black": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "orangeglass": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "windowglass": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "mirror": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "redglass": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "interior": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "carpaint_second": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "tire": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Material__2": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Material__1": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Material__3": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Material__4": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      }
+    },
+    "summary": {
+      "source-color": 14,
+      "manual-reproduction": 1
+    }
+  }
+}

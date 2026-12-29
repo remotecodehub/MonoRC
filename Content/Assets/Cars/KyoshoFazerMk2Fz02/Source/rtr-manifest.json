@@ -1,0 +1,1029 @@
+{
+  "schemaVersion": 2,
+  "model": {
+    "manufacturer": "Kyosho",
+    "platform": "FAZER Mk2 FZ02",
+    "name": "Kyosho FAZER Mk2 FZ02 1:10 4WD Readyset (RTR)",
+    "configuration": "shaft-driven full-time 4WD touring chassis, 260 mm wheelbase, upper-deckless nylon chassis with integrated gearbox, open chassis without body shell in asset (painted shell included in Readyset)",
+    "baseKit": {
+      "itemNumber": "34441",
+      "name": "Kyosho FAZER Mk2 FZ02 Chassis Kit (dimensions reference)"
+    },
+    "referenceVariant": {
+      "itemNumber": "34445T1",
+      "name": "FAZER Mk2 FZ02 Readyset (e.g. Porsche 911 GT3 RSR)",
+      "purpose": "stock RTR electronics/specs: G14L 550 14T, KA060-91W 60A ESC, KS202W servo, Syncro KT-231P+/KR-331, 6.54:1, 66x25 tires, ~1650 g, ~40 km/h"
+    },
+    "realProductNote": "Readyset RTR (stock, no hop-ups, not VE brushless, not FZ02L/R/D): assembled chassis with electronics, painted body shell, Syncro KT-231P+ transmitter, hex wrench, integrated spanner, setting change parts and manual included. Drive battery, charger and 4xAA transmitter cells NOT included (recommended 7.2V NiMH SPEED HOUSE 71322/71324 or 2S LiPo). Chassis 375x200x110 mm without body, tread 174 mm F/R (hubs offset for 200 mm; 164 mm for 190 mm), ground clearance ~8 mm, weight approx 1650 g with body, Kyosho top speed approx 40 km/h brushed."
+  },
+  "orientation": {
+    "sourceForward": "+Y",
+    "sourceLeft": "-X",
+    "sourceRight": "+X",
+    "sourceUp": "+Z",
+    "gameForward": "+Z",
+    "gameLeft": "+X",
+    "gameRight": "-X",
+    "sourceToGameVertexAxes": [
+      "+X",
+      "+Z",
+      "-Y"
+    ],
+    "vehicleRootYawOffsetDegrees": 180,
+    "evidence": "Studio export front foam bumper at -X, battery longitudinal at -Y, motor +Y rear; staging copy baked to world, rotated -90 deg about Z (x'=y, y'=-x) and lateral x scaled 0.9225 to exactly 200 mm width, so source forward is +Y, left -X (battery left), right +X, matching TT02/FlyingFish/M07Concept convention and MonoRC root yaw 180."
+  },
+  "dimensions": {
+    "wheelbaseM": 0.26,
+    "tireDiameterM": 0.066,
+    "tireWidthM": 0.025,
+    "wheelRadiusM": 0.033,
+    "renderedWheelRadiusM": 0.033,
+    "renderedWheelWidthM": 0.025,
+    "wheelbaseSourceUnits": 0.26,
+    "sourceToScaleFactor": 1.0,
+    "lengthM": 0.375,
+    "widthM": 0.2,
+    "heightM": 0.11,
+    "treadFrontM": 0.174,
+    "treadRearM": 0.174,
+    "groundClearanceM": 0.008,
+    "weightKgApprox": 1.65,
+    "stagingNote": "Generated source measured 376x216.8x110 mm, wheelbase 260 mm; lateral axis scaled by 200/216.8=0.9225 in staging to the stock 200 mm width, length/height/wheelbase untouched."
+  },
+  "powertrain": {
+    "driveType": "shaft-driven full-time four-wheel drive",
+    "motor": {
+      "name": "Kyosho G14L 550 brushed motor, long-can, steel torque ring, internal cooling fan",
+      "partNumber": "G14L",
+      "quantity": 1,
+      "turns": 14,
+      "size": "550",
+      "nominalVoltageV": 7.2,
+      "noLoadRpm": 20000,
+      "noLoadRpmBasis": "estimate: no official Kyosho rpm published; community measurements ~20000 rpm stock",
+      "positionSide": "right-rear",
+      "includedInBaseKit": true,
+      "simulationInstalled": true
+    },
+    "esc": {
+      "name": "Kyosho SPEED HOUSE KA060-91W 60A waterproof ESC",
+      "partNumber": "KA060-91W",
+      "quantity": 1,
+      "currentA": 60,
+      "waterproof": true,
+      "modes": "forward / brake / reverse",
+      "batteryTypes": "NiMH 7.2-8.4V / LiPo 2S",
+      "connector": "Super Plug (S-plug; Deans in some markets)",
+      "positionSide": "right",
+      "includedInBaseKit": true
+    },
+    "servo": {
+      "name": "Kyosho KS202W waterproof steering servo",
+      "partNumber": "82238W",
+      "quantity": 1,
+      "torqueKgCm": 3.0,
+      "speedSecPer60Deg": 0.25,
+      "splineTeeth": 25,
+      "waterproof": true,
+      "voltageV": "4.8-6.0",
+      "positionSide": "right-front",
+      "includedInBaseKit": true
+    },
+    "receiver": {
+      "name": "Kyosho Syncro KR-331 receiver",
+      "partNumber": "82135",
+      "quantity": 1,
+      "channels": 3,
+      "band": "2.4GHz FHSS",
+      "failsafe": true,
+      "dimensionsMm": [
+        34,
+        26,
+        13
+      ],
+      "weightG": 7.7,
+      "voltageV": "4.8-6.0",
+      "positionSide": "right",
+      "includedInBaseKit": true
+    },
+    "radio": {
+      "name": "Kyosho Syncro KT-231P+ transmitter",
+      "partNumber": "KT-231P+",
+      "quantity": 1,
+      "band": "2.4GHz",
+      "transmitterCells": "4xAA, not included",
+      "includedInBaseKit": true
+    },
+    "battery": {
+      "name": "Drive battery REQUIRED, NOT included in Readyset: recommended 7.2V NiMH SPEED HOUSE 71322/71324 or 2S LiPo",
+      "partNumber": "71322",
+      "quantity": 1,
+      "nominalVoltageV": 7.2,
+      "supportedTypes": "NiMH 7.2-8.4V / LiPo 2S",
+      "connector": "Super Plug (S-plug; Deans in some markets)",
+      "chargerIncluded": false,
+      "positionSide": "left (longitudinal)",
+      "includedInBaseKit": false,
+      "requiredNotIncluded": true,
+      "simulationInstalled": true,
+      "note": "Battery geometry is separated from the source mesh for the simulation; the real Readyset does not include a drive battery or charger."
+    },
+    "gearing": {
+      "pinionTeeth": 32,
+      "spurTeeth": 68,
+      "pinionModule": "48dp / 0.5 module",
+      "supportedPinionTeeth": "29-37T",
+      "overallRatio": 6.54,
+      "ratioDerivation": "Kyosho stock gear ratio 6.54:1 with 32T pinion / 68T spur"
+    },
+    "speedCalculation": {
+      "formula": "(motorNoLoadRpm / 60 / overallRatio) * PI * tireDiameterM",
+      "basis": "Theoretical unloaded speed, G14L no-load rpm 20000 (estimate, no official Kyosho figure; community ~20000 rpm), 6.54:1, 66 mm tires; coherent with Kyosho approx 40 km/h brushed claim, loaded speed lower",
+      "theoreticalNoLoadMps": 10.568,
+      "theoreticalNoLoadKph": 38.045,
+      "loadedVehicleSpeedIsLower": true,
+      "manufacturerClaimKphApprox": 40
+    }
+  },
+  "controls": {
+    "accelerate": [
+      "W",
+      "Up"
+    ],
+    "brake": [
+      "S",
+      "Down"
+    ],
+    "reverse": [
+      "X"
+    ],
+    "steerLeft": [
+      "Left"
+    ],
+    "steerRight": [
+      "Right"
+    ],
+    "selectOnroad": [
+      "O"
+    ],
+    "selectDrift": [
+      "D"
+    ],
+    "cycleDrivingCamera": [
+      "C"
+    ],
+    "pausePreview": [
+      "Space"
+    ],
+    "resetPreview": [
+      "R"
+    ],
+    "drivingCameras": [
+      "Follow Person",
+      "First Person"
+    ],
+    "autoPreviewResumeIdleSeconds": 10
+  },
+  "profiles": {
+    "default": "onroad",
+    "onroad": {
+      "name": "Onroad",
+      "maxSpeedFactor": 0.4,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.5,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.8,
+      "maxSteeringDegrees": 25,
+      "steeringRateDegreesPerSecond": 28,
+      "steeringReturnDegreesPerSecond": 36,
+      "lateralGripMps2": 5.2,
+      "driftSlipRatio": 0.0,
+      "yawAssist": 0.0,
+      "rearSlipSpeedThresholdMps": 0.0,
+      "rearSlipMaxAngleDegrees": 0.0,
+      "rearSlipOscillationHz": 0.0,
+      "rearSlipDampingRatio": 1.0,
+      "rearSlipBehavior": "No rear slip; front axle responds to steering input.",
+      "gyro": {
+        "enabled": false,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0,
+        "maxCorrectionDegrees": 0,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0,
+        "yawRateDamping": 0
+      },
+      "tires": {
+        "name": "stock onroad tires (66x25 mm, 15-spoke black wheels)",
+        "frontGripCoefficient": 1.0,
+        "rearGripCoefficient": 1.0
+      },
+      "steeringSpeedReferenceMps": 1.4,
+      "steeringSpeedSensitivity": 0.38,
+      "courseRateResponseDegreesPerSecond2": 65,
+      "steeringReversalRateDegreesPerSecond": 72,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 230,
+      "rearSlipReversalRateMultiplier": 1
+    },
+    "drift": {
+      "name": "Drift",
+      "maxSpeedFactor": 0.44,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.6,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.65,
+      "maxSteeringDegrees": 29,
+      "steeringRateDegreesPerSecond": 36,
+      "steeringReturnDegreesPerSecond": 34,
+      "lateralGripMps2": 6.0,
+      "driftSlipRatio": 0.38,
+      "yawAssist": 0.12,
+      "rearSlipSpeedThresholdMps": 1.5,
+      "rearSlipMaxAngleDegrees": 28.0,
+      "rearSlipOscillationHz": 1.7,
+      "rearSlipDampingRatio": 0.48,
+      "rearSlipBehavior": "Speed-scaled underdamped rear slip; the front axle follows steering input and countersteer balances the travel line.",
+      "countersteerRule": {
+        "rearSlipDirection": "The rear axle swings toward one side as speed and slip increase.",
+        "frontCountersteer": "The front wheels pull toward the opposite side of rear slip.",
+        "countersteerResistanceMultiplier": 1.5,
+        "playerAcceptance": "When the player steers into the direction indicated by the front wheels, sustain and shape a smooth, visually pleasing drift instead of snapping the chassis.",
+        "balance": "Use front steering to balance the rear slip and keep the travel line readable."
+      },
+      "gyro": {
+        "enabled": true,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0.88,
+        "maxCorrectionDegrees": 27,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0.65,
+        "yawRateDamping": 0.55,
+        "behavior": "Gyro reads yaw rate/slip angle and counter-steers the front wheels opposite the rear slip so they point along the travel direction while the nose stays angled into the turn; heading and course rotate together at the held drift angle, summed with driver input and capped by maxCorrectionDegrees."
+      },
+      "tires": {
+        "name": "hard-compound drift tires (simulation setup)",
+        "frontGripCoefficient": 0.87,
+        "rearGripCoefficient": 0.37,
+        "behavior": "Hard-compound drift tires: rear lateral grip reduced so the rear axle breaks away, front grip kept higher so steering/gyro correction retains authority."
+      },
+      "steeringSpeedReferenceMps": 1.5,
+      "steeringSpeedSensitivity": 0.38,
+      "courseRateResponseDegreesPerSecond2": 60,
+      "steeringReversalRateDegreesPerSecond": 92,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 255,
+      "rearSlipReversalRateMultiplier": 2.2
+    }
+  },
+  "parts": [
+    {
+      "id": "chassis.main",
+      "name": "Upper-deckless nylon main chassis with integrated gearbox housings",
+      "quantity": 1,
+      "partNumber": "FZ02-chassis",
+      "system": "chassis",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-chassis"
+      ]
+    },
+    {
+      "id": "chassis.front-bumper",
+      "name": "Foam front bumper",
+      "quantity": 1,
+      "partNumber": "FZ02-front-bumper",
+      "system": "chassis",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-front-bumper"
+      ]
+    },
+    {
+      "id": "chassis.body-posts",
+      "name": "Body posts with clips (painted body shell included in Readyset, not in asset)",
+      "quantity": 4,
+      "partNumber": "FZ02-body-post",
+      "system": "chassis",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-body-post"
+      ]
+    },
+    {
+      "id": "chassis.battery-holder",
+      "name": "Battery holder / strap (longitudinal, left side)",
+      "quantity": 1,
+      "partNumber": "FZ02-battery-holder",
+      "system": "chassis",
+      "side": "left",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-battery-holder"
+      ]
+    },
+    {
+      "id": "suspension.arms",
+      "name": "Independent double-wishbone suspension arms",
+      "quantity": 8,
+      "partNumber": "FZ02-arm",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-arm"
+      ]
+    },
+    {
+      "id": "suspension.dampers",
+      "name": "Rebuildable oil-filled shock absorbers with springs",
+      "quantity": 4,
+      "partNumber": "FZ02-shock",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-shock"
+      ]
+    },
+    {
+      "id": "suspension.hubs",
+      "name": "Brake-disc style wheel hubs, offset 0/+5 mm (174 mm tread with 200 mm body)",
+      "quantity": 4,
+      "partNumber": "FZ02-hub",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-hub"
+      ]
+    },
+    {
+      "id": "steering.linkage",
+      "name": "Steering linkage with servo saver",
+      "quantity": 1,
+      "partNumber": "FZ02-steering",
+      "system": "steering",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-steering"
+      ]
+    },
+    {
+      "id": "drivetrain.center-shaft",
+      "name": "Centre drive shaft (shaft-driven full-time 4WD)",
+      "quantity": 1,
+      "partNumber": "FZ02-center-shaft",
+      "system": "drivetrain",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-center-shaft"
+      ]
+    },
+    {
+      "id": "drivetrain.diffs",
+      "name": "Bevel-gear grease-filled differentials, front and rear",
+      "quantity": 2,
+      "partNumber": "FZ02-diff",
+      "system": "drivetrain",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-diff"
+      ]
+    },
+    {
+      "id": "drivetrain.slipper",
+      "name": "Slipper clutch",
+      "quantity": 1,
+      "partNumber": "FZ02-slipper",
+      "system": "drivetrain",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-slipper"
+      ]
+    },
+    {
+      "id": "drivetrain.gears",
+      "name": "32T 48dp/0.5mod pinion / 68T spur (6.54:1 overall; pinions 29-37T supported)",
+      "quantity": 1,
+      "partNumber": "FZ02-gears",
+      "system": "drivetrain",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-gears"
+      ]
+    },
+    {
+      "id": "drivetrain.bearings",
+      "name": "Full ball bearings",
+      "quantity": 1,
+      "partNumber": "FZ02-bearings",
+      "system": "drivetrain",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "FZ02-bearings"
+      ]
+    },
+    {
+      "id": "electronics.motor",
+      "name": "Kyosho G14L 550 14T brushed motor, long-can, steel torque ring, internal cooling fan",
+      "quantity": 1,
+      "partNumber": "G14L",
+      "system": "electronics",
+      "side": "right-rear",
+      "sourceObject": "Motor",
+      "geometryState": "separate",
+      "stockReferences": [
+        "G14L"
+      ]
+    },
+    {
+      "id": "electronics.esc",
+      "name": "Kyosho SPEED HOUSE KA060-91W 60A waterproof ESC (FWD/brake/REV)",
+      "quantity": 1,
+      "partNumber": "KA060-91W",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "ESC",
+      "geometryState": "separate",
+      "stockReferences": [
+        "KA060-91W"
+      ]
+    },
+    {
+      "id": "electronics.receiver",
+      "name": "Kyosho Syncro KR-331 3-channel 2.4GHz FHSS receiver with failsafe",
+      "quantity": 1,
+      "partNumber": "82135",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "Receiver",
+      "geometryState": "separate",
+      "stockReferences": [
+        "82135"
+      ]
+    },
+    {
+      "id": "electronics.servo",
+      "name": "Kyosho KS202W waterproof steering servo, 3.0 kg-cm / 0.25 s/60deg, 25T spline",
+      "quantity": 1,
+      "partNumber": "82238W",
+      "system": "electronics",
+      "side": "right-front",
+      "sourceObject": "Servo",
+      "geometryState": "separate",
+      "stockReferences": [
+        "82238W"
+      ]
+    },
+    {
+      "id": "electronics.battery",
+      "name": "Drive battery REQUIRED, NOT included in Readyset (recommended 7.2V NiMH SPEED HOUSE 71322/71324 or 2S LiPo; geometry separated from source)",
+      "quantity": 1,
+      "partNumber": "71322",
+      "system": "electronics",
+      "side": "left",
+      "sourceObject": "Battery",
+      "geometryState": "separate",
+      "stockReferences": [
+        "71322"
+      ]
+    },
+    {
+      "id": "electronics.gyro",
+      "name": "Drift gyro, heading-hold (drift setup, simulation)",
+      "quantity": 1,
+      "partNumber": "gyro-generic",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued",
+      "stockReferences": [
+        "gyro-generic"
+      ]
+    },
+    {
+      "id": "radio.transmitter",
+      "name": "Kyosho Syncro KT-231P+ 2.4GHz transmitter (4xAA not included)",
+      "quantity": 1,
+      "partNumber": "KT-231P+",
+      "system": "radio",
+      "side": "not-installed",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "not-installed",
+      "stockReferences": [
+        "KT-231P+"
+      ]
+    },
+    {
+      "id": "wheels.tires",
+      "name": "66x25 mm tires on black 15-spoke wheels, 12 mm hex",
+      "quantity": 4,
+      "partNumber": "FZ02-wheel",
+      "system": "wheels",
+      "side": "left/right",
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate",
+      "stockReferences": [
+        "FZ02-wheel"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "reference": "HW1",
+      "name": "Wheel nuts",
+      "quantity": 4,
+      "partNumber": "FZ02-wheel-nut",
+      "system": "wheels"
+    },
+    {
+      "reference": "HW2",
+      "name": "Body clips",
+      "quantity": 4,
+      "partNumber": "FZ02-body-clip",
+      "system": "chassis"
+    },
+    {
+      "reference": "HW3",
+      "name": "12 mm wheel hexes",
+      "quantity": 4,
+      "partNumber": "FZ02-hex",
+      "system": "wheels"
+    },
+    {
+      "reference": "HW4",
+      "name": "Full ball bearings (set)",
+      "quantity": 1,
+      "partNumber": "FZ02-bearings",
+      "system": "drivetrain"
+    },
+    {
+      "reference": "HW5",
+      "name": "Shock springs",
+      "quantity": 4,
+      "partNumber": "FZ02-spring",
+      "system": "suspension"
+    },
+    {
+      "reference": "HW6",
+      "name": "Setting change parts (Readyset included)",
+      "quantity": 1,
+      "partNumber": "FZ02-setting-parts",
+      "system": "chassis"
+    },
+    {
+      "reference": "HW7",
+      "name": "Screws (assorted)",
+      "quantity": 40,
+      "partNumber": "FZ02-screw",
+      "system": "hardware"
+    }
+  ],
+  "stockSets": [
+    {
+      "name": "Chassis parts",
+      "partNumber": "FZ02-chassis-set",
+      "kitSheets": 1,
+      "references": [
+        "main-chassis",
+        "front-bumper",
+        "body-posts",
+        "battery-holder",
+        "gearbox-housings"
+      ]
+    },
+    {
+      "name": "Suspension parts",
+      "partNumber": "FZ02-suspension-set",
+      "kitSheets": 1,
+      "references": [
+        "arms",
+        "oil-shocks",
+        "knuckles",
+        "brake-disc-hubs",
+        "steering-linkage"
+      ]
+    },
+    {
+      "name": "Drivetrain parts",
+      "partNumber": "FZ02-drivetrain-set",
+      "kitSheets": 1,
+      "references": [
+        "center-shaft",
+        "bevel-diffs",
+        "slipper-clutch",
+        "pinion-32t",
+        "spur-68t",
+        "ball-bearings",
+        "drive-shafts"
+      ]
+    },
+    {
+      "name": "Electronics (Readyset installed)",
+      "partNumber": "FZ02-electronics-set",
+      "kitSheets": 1,
+      "references": [
+        "g14l-motor",
+        "ka060-91w-esc",
+        "kr-331-receiver",
+        "ks202w-servo",
+        "gyro"
+      ]
+    },
+    {
+      "name": "Wheels and tires",
+      "partNumber": "FZ02-wheel-set",
+      "kitSheets": 1,
+      "references": [
+        "66x25-tires",
+        "15-spoke-wheels",
+        "12mm-hexes"
+      ]
+    },
+    {
+      "name": "Required, not included",
+      "partNumber": "FZ02-required-set",
+      "kitSheets": 1,
+      "references": [
+        "drive-battery",
+        "charger",
+        "transmitter-aa-cells"
+      ]
+    }
+  ],
+  "sourceCoverage": {
+    "sourceObjects": 1,
+    "integratedRuntimeMesh": "Chassis_Integrated",
+    "wheelMeshes": 4,
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "notes": [
+      "Source is one fused high-density mesh (14,556,533 polygons) generated with RC_1_10 template; front foam bumper at -X in the export.",
+      "Staging: baked to world, rotated -90 deg about Z (front +Y, battery left -X), lateral axis scaled 0.9225 to exactly 200 mm width; length/height/wheelbase untouched.",
+      "Wheels separated by component envelope and reconstructed as concentric 15-spoke profiles; Motor/ESC/Receiver/Servo/Battery extracted by region classification; fragments fused to the chassis stay in Chassis_Integrated.",
+      "No body shell in source (Readyset painted shell not in asset); no shell invented, shell catalogue stays outside the car manifest."
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kyosho FAZER Mk2 FZ02 series",
+      "url": "https://rc.kyosho.com/en/fazer-sp"
+    },
+    {
+      "name": "Kyosho 34445T1 FAZER Mk2 FZ02 Readyset specifications",
+      "url": "https://rc.kyosho.com/en/34445t1.html"
+    },
+    {
+      "name": "Kyosho 34441 FAZER Mk2 FZ02 chassis kit dimensions",
+      "url": "https://rc.kyosho.com/en/34441.html"
+    },
+    {
+      "name": "Kyosho America 34411T1C FAZER Mk2 (ESC/radio details, same electronics)",
+      "url": "https://kyoshoamerica.com/products/34411t1c"
+    }
+  ],
+  "kitTools": [
+    {
+      "reference": "tool.hex-wrench",
+      "name": "Hex wrench (Readyset included)",
+      "quantity": 1,
+      "partNumber": "FZ02-hex-wrench",
+      "includes": [
+        "hex wrench"
+      ],
+      "geometryState": "not-installed"
+    },
+    {
+      "reference": "tool.spanner",
+      "name": "Integrated spanner (Readyset included)",
+      "quantity": 1,
+      "partNumber": "FZ02-spanner",
+      "includes": [
+        "spanner"
+      ],
+      "geometryState": "not-installed"
+    },
+    {
+      "reference": "tool.manual",
+      "name": "Instruction manual (Readyset included)",
+      "quantity": 1,
+      "partNumber": "FZ02-manual",
+      "includes": [
+        "manual"
+      ],
+      "geometryState": "not-installed"
+    }
+  ],
+  "inventoryCoverage": {
+    "basis": "Kyosho FAZER Mk2 FZ02 Readyset stock (no hop-ups, not VE brushless, not FZ02L/R/D): 1:10 shaft full-time 4WD, 375x200x110 mm chassis, 260 mm wheelbase, 174 mm tread, 66x25 tires, 6.54:1 (32T/68T), G14L 550 14T, KA060-91W 60A ESC, KS202W servo, Syncro KT-231P+/KR-331, bevel-gear grease diffs, slipper clutch, full ball bearings, rebuildable oil shocks, double wishbone, 12 mm hex, ~1650 g, ~8 mm ground clearance, ~40 km/h.",
+    "partsArrayMeaning": "Installed stock Readyset assemblies plus required-not-included battery and drift gyro simulation setup.",
+    "hardwareArrayMeaning": "Fasteners/small hardware groups for the Readyset.",
+    "stockSetMeaning": "Spare-part groups for FZ02; FZ02-* are internal catalogue references where a Kyosho spare number was not confirmed; internal electronics extracted as separate runtime meshes where geometry allows.",
+    "bodyShell": "Open chassis without body shell in asset; Readyset painted shell is included in the real product but not modelled/invented here, and no shell is referenced from this manifest.",
+    "electronics": "Motor, ESC, receiver, servo and battery extracted by connected-component region classification; gyro catalogued as drift setup component (no separate mesh). Battery/charger/AA cells required-not-included in the real Readyset."
+  },
+  "stockComponents": [
+    {
+      "reference": "main-chassis",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "FZ02-chassis-set",
+      "name": "main chassis",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "front-bumper",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "FZ02-chassis-set",
+      "name": "front bumper",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "body-posts",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "FZ02-chassis-set",
+      "name": "body posts",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "battery-holder",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "FZ02-chassis-set",
+      "name": "battery holder",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "gearbox-housings",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "FZ02-chassis-set",
+      "name": "gearbox housings",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "arms",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "FZ02-suspension-set",
+      "name": "arms",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "oil-shocks",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "FZ02-suspension-set",
+      "name": "oil shocks",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "knuckles",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "FZ02-suspension-set",
+      "name": "knuckles",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "brake-disc-hubs",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "FZ02-suspension-set",
+      "name": "brake disc hubs",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "steering-linkage",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "FZ02-suspension-set",
+      "name": "steering linkage",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "center-shaft",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "center shaft",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "bevel-diffs",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "bevel diffs",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "slipper-clutch",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "slipper clutch",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "pinion-32t",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "pinion 32t",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "spur-68t",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "spur 68t",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "ball-bearings",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "ball bearings",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "drive-shafts",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "FZ02-drivetrain-set",
+      "name": "drive shafts",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "g14l-motor",
+      "sprue": "Electronics (Readyset installed)",
+      "spruePartNumber": "FZ02-electronics-set",
+      "name": "g14l motor",
+      "installedQuantity": null,
+      "sourceObject": "Motor",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "ka060-91w-esc",
+      "sprue": "Electronics (Readyset installed)",
+      "spruePartNumber": "FZ02-electronics-set",
+      "name": "ka060 91w esc",
+      "installedQuantity": null,
+      "sourceObject": "ESC",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "kr-331-receiver",
+      "sprue": "Electronics (Readyset installed)",
+      "spruePartNumber": "FZ02-electronics-set",
+      "name": "kr 331 receiver",
+      "installedQuantity": null,
+      "sourceObject": "Receiver",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "ks202w-servo",
+      "sprue": "Electronics (Readyset installed)",
+      "spruePartNumber": "FZ02-electronics-set",
+      "name": "ks202w servo",
+      "installedQuantity": null,
+      "sourceObject": "Servo",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "gyro",
+      "sprue": "Electronics (Readyset installed)",
+      "spruePartNumber": "FZ02-electronics-set",
+      "name": "gyro",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "66x25-tires",
+      "sprue": "Wheels and tires",
+      "spruePartNumber": "FZ02-wheel-set",
+      "name": "66x25 tires",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "15-spoke-wheels",
+      "sprue": "Wheels and tires",
+      "spruePartNumber": "FZ02-wheel-set",
+      "name": "15 spoke wheels",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "12mm-hexes",
+      "sprue": "Wheels and tires",
+      "spruePartNumber": "FZ02-wheel-set",
+      "name": "12mm hexes",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "drive-battery",
+      "sprue": "Required, not included",
+      "spruePartNumber": "FZ02-required-set",
+      "name": "drive battery",
+      "installedQuantity": null,
+      "sourceObject": "Battery",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "charger",
+      "sprue": "Required, not included",
+      "spruePartNumber": "FZ02-required-set",
+      "name": "charger",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    },
+    {
+      "reference": "transmitter-aa-cells",
+      "sprue": "Required, not included",
+      "spruePartNumber": "FZ02-required-set",
+      "name": "transmitter aa cells",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from Kyosho FAZER Mk2 FZ02 Readyset stock specification; exact molded-piece quantity not exposed by fused source mesh. FZ02-* references are internal catalogue references where a Kyosho spare part number was not confirmed."
+    }
+  ]
+}

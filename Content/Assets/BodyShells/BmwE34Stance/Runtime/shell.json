@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "bmw-e34-stance",
+  "name": "BmwE34Stance",
+  "displayName": "BMW E34 [stance style]",
+  "title": "BMW E34 [stance style]",
+  "author": "Myedsu",
+  "sourceUrl": "https://skfb.ly/oIEuv",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "BMW E34 [stance style]",
+    "author": "Myedsu",
+    "sourceUrl": "https://skfb.ly/oIEuv",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/BmwE34Stance_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.6437868475914001,
+    "length": 1.565749168395996,
+    "height": 0.42159077152609825,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.3259442150592804,
+        0.31784263253211975
+      ],
+      [
+        -0.8223446011543274,
+        0.7434045672416687
+      ],
+      [
+        0.047731105238199234,
+        0.4693218767642975
+      ]
+    ],
+    "space": "front +Y, ground z=0, wheelbase = 1",
+    "sourceFrame": {
+      "widthAxis": "+x",
+      "frontAxis": "+y",
+      "upAxis": "+z"
+    }
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.31223662108182904,
+    "segmentHalfLengthNormalized": 0.470637963116169,
+    "centerForwardOffsetNormalized": -0.039470016956329346,
+    "centerSideOffsetNormalized": -0.004050791263580322,
+    "heightNormalized": 0.42159077152609825,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.008,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests and binds to no chassis."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 3,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "headlight",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.002"
+      },
+      {
+        "name": "headlight signal lights",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.002"
+      },
+      {
+        "name": "bmw logo",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "bmwlogo.png.001"
+      },
+      {
+        "name": "body paint",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "body plastic",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "body focus",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "win frame",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "win",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "body chrome",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "mirror",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "body print",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "alum",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Material.001",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.001"
+      },
+      {
+        "name": "Material.013",
+        "atlasTile": [
+          5,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.001"
+      },
+      {
+        "name": "Material.003",
+        "atlasTile": [
+          6,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b",
+        "atlasTile": [
+          7,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "license_albedo_myedsu_GB.png.001"
+      },
+      {
+        "name": "number_texture",
+        "atlasTile": [
+          0,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "number_frame_tex_sketch.png"
+      },
+      {
+        "name": "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.001",
+        "atlasTile": [
+          1,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "license_albedo_myedsu_GB.png.001"
+      },
+      {
+        "name": "number_texture.001",
+        "atlasTile": [
+          2,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "number_frame_tex_sketch.png"
+      },
+      {
+        "name": "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.002",
+        "atlasTile": [
+          3,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      }
+    ],
+    "liveries": [],
+    "textureOriginSummary": {
+      "source-texture": 9,
+      "source-color": 8,
+      "manual-reproduction": 3
+    }
+  }
+}

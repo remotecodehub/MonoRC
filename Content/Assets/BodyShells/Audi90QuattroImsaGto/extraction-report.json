@@ -1,0 +1,95 @@
+{
+  "source": "/Users/weslley/Cars/1989-audi-90-quattro-imsa-gto/source/audi90_gto.glb",
+  "name": "Audi90QuattroImsaGto",
+  "objects_total": 34,
+  "polygons_total": 199702,
+  "removed": {
+    "interior": {
+      "objects": 18,
+      "polygons": 31434,
+      "names": [
+        "Mesh_11",
+        "Mesh_12",
+        "Mesh_13",
+        "Mesh_14",
+        "Mesh_15",
+        "Mesh_16",
+        "Mesh_17",
+        "Mesh_18",
+        "Mesh_20",
+        "Mesh_21",
+        "Mesh_22",
+        "Mesh_23",
+        "Mesh_24",
+        "Mesh_25",
+        "Mesh_26",
+        "Mesh_27",
+        "Mesh_30",
+        "Mesh_35"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 3,
+      "polygons": 29012,
+      "names": [
+        "Mesh_31",
+        "Mesh_32",
+        "Mesh_33"
+      ]
+    }
+  },
+  "kept_objects": 13,
+  "kept_polygons": 139256,
+  "source_wheelbase": 2.537571139675335,
+  "source_front_axle_y": -1.196447983447626,
+  "source_rear_axle_y": 1.3411231562277088,
+  "source_ground_z": 0.004924107808619738,
+  "final_polygons": 30636,
+  "normalized_bounds": [
+    [
+      -0.3976905345916748,
+      0.39771467447280884
+    ],
+    [
+      -0.8549187183380127,
+      0.8398512005805969
+    ],
+    [
+      0.031415145844221115,
+      0.6367658972740173
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.7954052090644836,
+    "length": 1.6947699189186096,
+    "height": 0.6053507514297962
+  },
+  "atlas_materials": [
+    "AUDI_90_PAINT.002",
+    "AUDI_90_MISC.002",
+    "AUDI_90_TAILLIGHTS.002",
+    "AUDI_90_LIGHTS.002",
+    "GENERIC_WINDOWS.002",
+    "AUDI_90_BADGES.002",
+    "AUDI_90_CARBON.002",
+    "wiper.002",
+    "AUDI_90_PAINT_SILVER.002",
+    "AUDI_90_PAINT_BLACK.002",
+    "AUDI_90_KEVLAR.002",
+    "GENERIC_MIRROR_SKIN.002",
+    "mirror.002"
+  ],
+  "runtime_vertices": 91908,
+  "runtime_triangles": 30636,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.38577152639627454,
+    "segmentHalfLengthNormalized": 0.46161343306303027,
+    "centerForwardOffsetNormalized": -0.007533758878707886,
+    "centerSideOffsetNormalized": 1.2069940567016602e-05,
+    "heightNormalized": 0.6053507514297962,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  }
+}

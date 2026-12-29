@@ -1,15 +1,17 @@
 <Project>
-  <Target Name="BuildContent" AfterTargets="BeforeBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+  <Target Name="BuildContent" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
     <MSBuild Projects="$(MSBuildThisFileDirectory)Content.csproj" Targets="Build" Properties="Configuration=Debug" RemoveProperties="TargetFramework;RuntimeIdentifier;RuntimeIdentifiers;SelfContained">
       <Output TaskParameter="TargetOutputs" ItemName="_ContentBuilderAssembly" />
     </MSBuild>
     <PropertyGroup>
       <ContentOutput>$([MSBuild]::NormalizePath('$(ProjectDir)', '$(OutputPath)').TrimEnd('\/'))</ContentOutput>
+      <ContentOutput Condition="'$(MonoGamePlatform)' == 'Android' Or '$(MonoGamePlatform)' == 'iOS'">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(IntermediateOutputPath)', 'generated-content'))</ContentOutput>
+      <ContentOutput Condition="'$(MonoGamePlatform)' == 'WebGL2'">$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', 'wwwroot'))</ContentOutput>
       <ContentTemp>$([MSBuild]::NormalizePath('$(ProjectDir)', '$(IntermediateOutputPath)').TrimEnd('\/'))</ContentTemp>
       <ContentArgs>build -p $(MonoGamePlatform) -s "$(MSBuildThisFileDirectory)Assets" -o "$(ContentOutput)" -i "$(ContentTemp)"</ContentArgs>
-      <ContentCommand>@(_ContentBuilderAssembly->'%(RootDir)%(Directory)%(Filename)')</ContentCommand>
+      <ContentCommand>@(_ContentBuilderAssembly)</ContentCommand>
     </PropertyGroup>
-    <Exec Command="&quot;$(ContentCommand)&quot; $(ContentArgs)" WorkingDirectory="$(MSBuildThisFileDirectory)..\" CustomErrorRegularExpression="\[E\] .+" CustomWarningRegularExpression="\[W\] .+" />
+    <Exec Command="dotnet &quot;$(ContentCommand)&quot; $(ContentArgs)" WorkingDirectory="$(MSBuildThisFileDirectory)..\" CustomErrorRegularExpression="\[E\] .+" CustomWarningRegularExpression="\[W\] .+" />
   </Target>
   <Target Name="AddGeneratedContentAssets" AfterTargets="BuildContent" Condition="'$(DesignTimeBuild)' != 'true'">
     <ItemGroup>
@@ -27,9 +29,15 @@
         <Link>Content\%(GeneratedAsset.RecursiveDir)%(GeneratedAsset.Filename)%(GeneratedAsset.Extension)</Link>
       </BundleResource>
 
+      <Content Include="@(GeneratedAsset)" Condition="'$(MonoGamePlatform)' == 'WebGL2'">
+        <Link>wwwroot/Content/%(GeneratedAsset.RecursiveDir)%(GeneratedAsset.Filename)%(GeneratedAsset.Extension)</Link>
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      </Content>
+
       <!-- Copy content for `dotnet publish` builds -->
       <ContentWithTargetPath Include="@(GeneratedAsset)"
-        Condition="'$(MonoGamePlatform)' != 'Android' And '$(MonoGamePlatform)' != 'iOS'">
+        Condition="'$(MonoGamePlatform)' == 'DesktopGL'">
         <TargetPath>Content\%(GeneratedAsset.RecursiveDir)%(GeneratedAsset.Filename)%(GeneratedAsset.Extension)</TargetPath>
         <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       </ContentWithTargetPath>

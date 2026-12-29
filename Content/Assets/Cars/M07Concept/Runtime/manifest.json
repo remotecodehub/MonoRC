@@ -1,0 +1,910 @@
+{
+  "schemaVersion": 2,
+  "model": "Tamiya M-07 Concept 1:10 FWD chassis (58647)",
+  "modelInfo": {
+    "manufacturer": "Tamiya",
+    "platform": "M-07 Concept",
+    "name": "Tamiya M-07 Concept 1:10 FWD chassis (58647)",
+    "configuration": "front-midship motor, front-wheel drive monocoque chassis kit, 225 mm (M) wheelbase, bare rolling chassis without body shell",
+    "baseKit": {
+      "itemNumber": "58647",
+      "name": "Tamiya M-07 Concept Chassis Kit"
+    },
+    "referenceVariant": {
+      "itemNumber": "58647",
+      "name": "M-07 Concept (M wheelbase)",
+      "purpose": "225 mm wheelbase, 332x164 mm, 5.78:1 with included 20T pinion"
+    },
+    "realProductNote": "Chassis kit: body, Type 540 motor, tires, ESC, radio, servo and battery are sold separately; electronics/tires recorded here are the simulation-installed stock-equivalent setup. Specs: 332 mm length incl. bumper, 164 mm width, 225/239 mm selectable wheelbase (225 used), monocoque frame, gear differential, 3-piece steering tie-rod, 4-wheel double wishbone, CVA oil dampers, full ball bearings, universal drive shafts, hi-torque servo saver, gear ratio 5.78:1 with included 20T pinion."
+  },
+  "wheelRadius": 0.03,
+  "wheelbaseM": 0.225,
+  "dimensions": {
+    "wheelbaseM": 0.225,
+    "tireDiameterM": 0.06,
+    "tireWidthM": 0.024,
+    "wheelRadiusM": 0.03,
+    "renderedWheelRadiusM": 0.03,
+    "renderedWheelWidthM": 0.024,
+    "wheelbaseSourceUnits": 0.151,
+    "sourceToScaleFactor": 1.490066225165563,
+    "lengthM": 0.332,
+    "widthM": 0.164
+  },
+  "orientation": {
+    "sourceForward": "+Y",
+    "sourceLeft": "-X",
+    "sourceRight": "+X",
+    "sourceUp": "+Z",
+    "gameForward": "+Z",
+    "gameLeft": "+X",
+    "gameRight": "-X",
+    "sourceToGameVertexAxes": [
+      "+X",
+      "+Z",
+      "-Y"
+    ],
+    "vehicleRootYawOffsetDegrees": 180,
+    "evidence": "Studio export front foam bumper at +X; staging copy rotated +90 deg about Z so source forward is +Y, left -X, right +X, matching TT02/FlyingFish convention and MonoRC root yaw 180."
+  },
+  "powertrain": {
+    "driveType": "front-wheel drive (front-midship motor)",
+    "motor": {
+      "name": "Tamiya Torque Tuned 540 brushed motor (simulation installed)",
+      "partNumber": "54358",
+      "quantity": 1,
+      "turns": 25,
+      "nominalVoltageV": 7.2,
+      "noLoadRpm": 16000,
+      "maximumTorqueAtVoltageV": 7.2,
+      "currentAtMaximumTorqueA": 7.9,
+      "positionSide": "front-center",
+      "maximumTorqueNm": 0.025,
+      "includedInBaseKit": false,
+      "simulationInstalled": true
+    },
+    "battery": {
+      "name": "7.2V NiMH / 7.4V LiPo stick pack (simulation installed)",
+      "quantity": 1,
+      "nominalVoltageV": 7.2,
+      "positionSide": "center",
+      "includedInBaseKit": false,
+      "simulationInstalled": true
+    },
+    "gearing": {
+      "pinionTeeth": 20,
+      "spurTeeth": 52,
+      "internalReduction": 2.225,
+      "overallRatio": 5.78,
+      "ratioDerivation": "kit gear ratio 5.78:1 with included 20T pinion (52T spur, internal reduction recorded as nominal equivalent)"
+    },
+    "speedCalculation": {
+      "formula": "(motorNoLoadRpm / 60 / overallRatio) * PI * tireDiameterM",
+      "basis": "Theoretical unloaded speed, Torque Tuned-class 16000 rpm at 7.2V (estimate), 5.78:1, 60D tires",
+      "theoreticalNoLoadMps": 8.6965,
+      "theoreticalNoLoadKph": 31.3072,
+      "loadedVehicleSpeedIsLower": true
+    }
+  },
+  "controls": {
+    "accelerate": [
+      "W",
+      "Up"
+    ],
+    "brake": [
+      "S",
+      "Down"
+    ],
+    "reverse": [
+      "X"
+    ],
+    "steerLeft": [
+      "Left"
+    ],
+    "steerRight": [
+      "Right"
+    ],
+    "selectOnroad": [
+      "O"
+    ],
+    "selectDrift": [
+      "D"
+    ],
+    "cycleDrivingCamera": [
+      "C"
+    ],
+    "pausePreview": [
+      "Space"
+    ],
+    "resetPreview": [
+      "R"
+    ],
+    "drivingCameras": [
+      "Follow Person",
+      "First Person"
+    ],
+    "autoPreviewResumeIdleSeconds": 10
+  },
+  "profiles": {
+    "default": "onroad",
+    "onroad": {
+      "name": "Onroad",
+      "maxSpeedFactor": 0.4,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.4,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.8,
+      "maxSteeringDegrees": 24,
+      "steeringRateDegreesPerSecond": 26,
+      "steeringReturnDegreesPerSecond": 36,
+      "lateralGripMps2": 5.0,
+      "driftSlipRatio": 0.0,
+      "yawAssist": 0.0,
+      "rearSlipSpeedThresholdMps": 0.0,
+      "rearSlipMaxAngleDegrees": 0.0,
+      "rearSlipOscillationHz": 0.0,
+      "rearSlipDampingRatio": 1.0,
+      "rearSlipBehavior": "No rear slip; front axle responds to steering input.",
+      "gyro": {
+        "enabled": false,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0,
+        "maxCorrectionDegrees": 0,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0,
+        "yawRateDamping": 0
+      },
+      "tires": {
+        "name": "stock onroad tires",
+        "frontGripCoefficient": 1.0,
+        "rearGripCoefficient": 1.0
+      },
+      "steeringSpeedReferenceMps": 1.3,
+      "steeringSpeedSensitivity": 0.42,
+      "courseRateResponseDegreesPerSecond2": 60,
+      "steeringReversalRateDegreesPerSecond": 68,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 215,
+      "rearSlipReversalRateMultiplier": 1
+    },
+    "drift": {
+      "name": "Drift",
+      "maxSpeedFactor": 0.45,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.5,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.65,
+      "maxSteeringDegrees": 28,
+      "steeringRateDegreesPerSecond": 32,
+      "steeringReturnDegreesPerSecond": 34,
+      "lateralGripMps2": 5.6,
+      "driftSlipRatio": 0.36,
+      "yawAssist": 0.12,
+      "rearSlipSpeedThresholdMps": 1.5,
+      "rearSlipMaxAngleDegrees": 28.0,
+      "rearSlipOscillationHz": 1.7,
+      "rearSlipDampingRatio": 0.48,
+      "rearSlipBehavior": "FWD drift with gyro: hard rear drift tires break away, front axle (driven) pulls and gyro counter-steers opposite rear slip to hold heading.",
+      "countersteerRule": {
+        "rearSlipDirection": "The rear axle swings toward one side as speed and slip increase.",
+        "frontCountersteer": "The front wheels pull toward the opposite side of rear slip.",
+        "countersteerResistanceMultiplier": 1.5,
+        "playerAcceptance": "When the player steers into the direction indicated by the front wheels, sustain and shape a smooth, visually pleasing drift instead of snapping the chassis.",
+        "balance": "Use front steering to balance the rear slip and keep the travel line readable."
+      },
+      "gyro": {
+        "enabled": true,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 1.0,
+        "maxCorrectionDegrees": 30,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0.65,
+        "yawRateDamping": 0.55,
+        "behavior": "Gyro reads yaw rate/slip angle and counter-steers the front wheels opposite the rear slip so they point along the travel direction while the nose stays angled into the turn; heading and course rotate together at the held drift angle, summed with driver input and capped by maxCorrectionDegrees."
+      },
+      "tires": {
+        "name": "hard-compound drift tires (simulation setup)",
+        "frontGripCoefficient": 0.95,
+        "rearGripCoefficient": 0.32,
+        "behavior": "Hard-compound drift tires: rear lateral grip reduced so the rear axle breaks away, front grip kept higher so steering/gyro correction retains authority."
+      },
+      "steeringSpeedReferenceMps": 1.4,
+      "steeringSpeedSensitivity": 0.42,
+      "courseRateResponseDegreesPerSecond2": 55,
+      "steeringReversalRateDegreesPerSecond": 84,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 235,
+      "rearSlipReversalRateMultiplier": 2.2
+    }
+  },
+  "parts": [
+    {
+      "id": "chassis.monocoque",
+      "name": "Monocoque frame (detachable lower section)",
+      "quantity": 1,
+      "partNumber": "58647-frame",
+      "system": "chassis",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-frame"
+      ]
+    },
+    {
+      "id": "chassis.front-bumper",
+      "name": "Foam front bumper",
+      "quantity": 1,
+      "partNumber": "58647-bumper",
+      "system": "chassis",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-bumper"
+      ]
+    },
+    {
+      "id": "chassis.body-posts",
+      "name": "Body posts with clips",
+      "quantity": 4,
+      "partNumber": "58647-body-post",
+      "system": "chassis",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-body-post"
+      ]
+    },
+    {
+      "id": "suspension.arms",
+      "name": "Long double-wishbone suspension arms",
+      "quantity": 8,
+      "partNumber": "58647-arm",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-arm"
+      ]
+    },
+    {
+      "id": "suspension.dampers",
+      "name": "CVA oil dampers with springs",
+      "quantity": 4,
+      "partNumber": "58647-cva",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-cva"
+      ]
+    },
+    {
+      "id": "steering.tie-rod",
+      "name": "3-piece steering tie-rod + hi-torque servo saver",
+      "quantity": 1,
+      "partNumber": "58647-steering",
+      "system": "steering",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-steering"
+      ]
+    },
+    {
+      "id": "drivetrain.diff",
+      "name": "Oil-filled gear differential (TA06 type)",
+      "quantity": 1,
+      "partNumber": "58647-diff",
+      "system": "drivetrain",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-diff"
+      ]
+    },
+    {
+      "id": "drivetrain.shafts",
+      "name": "Universal drive shafts",
+      "quantity": 2,
+      "partNumber": "58647-shaft",
+      "system": "drivetrain",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-shaft"
+      ]
+    },
+    {
+      "id": "drivetrain.gears",
+      "name": "20T pinion / 52T spur (5.78:1)",
+      "quantity": 1,
+      "partNumber": "58647-gears",
+      "system": "drivetrain",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "58647-gears"
+      ]
+    },
+    {
+      "id": "electronics.motor",
+      "name": "Torque Tuned 540 motor (simulation installed)",
+      "quantity": 1,
+      "partNumber": "54358",
+      "system": "electronics",
+      "side": "front-center",
+      "sourceObject": "Motor",
+      "geometryState": "separate",
+      "stockReferences": [
+        "54358"
+      ]
+    },
+    {
+      "id": "electronics.esc",
+      "name": "TBLE-02S-class ESC (simulation installed)",
+      "quantity": 1,
+      "partNumber": "45057",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "ESC",
+      "geometryState": "separate",
+      "stockReferences": [
+        "45057"
+      ]
+    },
+    {
+      "id": "electronics.receiver",
+      "name": "2-channel receiver (simulation installed)",
+      "quantity": 1,
+      "partNumber": "58647-receiver",
+      "system": "electronics",
+      "side": "left",
+      "sourceObject": "Receiver",
+      "geometryState": "separate",
+      "stockReferences": [
+        "58647-receiver"
+      ]
+    },
+    {
+      "id": "electronics.servo",
+      "name": "Steering servo (simulation installed)",
+      "quantity": 1,
+      "partNumber": "58647-servo",
+      "system": "electronics",
+      "side": "left",
+      "sourceObject": "Servo",
+      "geometryState": "separate",
+      "stockReferences": [
+        "58647-servo"
+      ]
+    },
+    {
+      "id": "electronics.battery",
+      "name": "Stick battery pack (simulation installed)",
+      "quantity": 1,
+      "partNumber": "58647-battery",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Battery",
+      "geometryState": "separate",
+      "stockReferences": [
+        "58647-battery"
+      ]
+    },
+    {
+      "id": "electronics.gyro",
+      "name": "Drift gyro, heading-hold (drift setup)",
+      "quantity": 1,
+      "partNumber": "gyro-generic",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued",
+      "stockReferences": [
+        "gyro-generic"
+      ]
+    },
+    {
+      "id": "wheels.tires",
+      "name": "60D M-chassis tires on black spoke wheels (simulation installed)",
+      "quantity": 4,
+      "partNumber": "58647-wheel",
+      "system": "wheels",
+      "side": "left/right",
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate",
+      "stockReferences": [
+        "58647-wheel"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "reference": "HW1",
+      "name": "Wheel nuts (blue anodized)",
+      "quantity": 4,
+      "partNumber": "58647-wheel-nut",
+      "system": "wheels"
+    },
+    {
+      "reference": "HW2",
+      "name": "Body clips",
+      "quantity": 4,
+      "partNumber": "58647-body-clip",
+      "system": "chassis"
+    },
+    {
+      "reference": "HW3",
+      "name": "Full ball bearings",
+      "quantity": 16,
+      "partNumber": "58647-bearing",
+      "system": "drivetrain"
+    },
+    {
+      "reference": "HW4",
+      "name": "Screws (assorted)",
+      "quantity": 40,
+      "partNumber": "58647-screw",
+      "system": "hardware"
+    },
+    {
+      "reference": "HW5",
+      "name": "Shock springs",
+      "quantity": 4,
+      "partNumber": "58647-spring",
+      "system": "suspension"
+    },
+    {
+      "reference": "HW6",
+      "name": "12 mm wheel hexes",
+      "quantity": 4,
+      "partNumber": "58647-hex",
+      "system": "wheels"
+    }
+  ],
+  "stockSets": [
+    {
+      "name": "Frame parts",
+      "partNumber": "58647-frame-set",
+      "kitSheets": 1,
+      "references": [
+        "monocoque",
+        "lower-section",
+        "front-bumper",
+        "body-posts"
+      ]
+    },
+    {
+      "name": "Suspension parts",
+      "partNumber": "58647-suspension-set",
+      "kitSheets": 1,
+      "references": [
+        "arms",
+        "cva-dampers",
+        "knuckles",
+        "steering-tie-rod"
+      ]
+    },
+    {
+      "name": "Drivetrain parts",
+      "partNumber": "58647-drivetrain-set",
+      "kitSheets": 1,
+      "references": [
+        "gear-diff",
+        "universal-shafts",
+        "pinion-20t",
+        "spur-52t"
+      ]
+    },
+    {
+      "name": "Electronics (separate)",
+      "partNumber": "58647-electronics-set",
+      "kitSheets": 1,
+      "references": [
+        "motor",
+        "esc",
+        "receiver",
+        "servo",
+        "battery",
+        "gyro"
+      ]
+    },
+    {
+      "name": "Wheels and tires (separate)",
+      "partNumber": "58647-wheel-set",
+      "kitSheets": 1,
+      "references": [
+        "60d-tires",
+        "black-wheels"
+      ]
+    }
+  ],
+  "stockComponents": [
+    {
+      "reference": "monocoque",
+      "sprue": "Frame parts",
+      "spruePartNumber": "58647-frame-set",
+      "name": "monocoque",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "lower-section",
+      "sprue": "Frame parts",
+      "spruePartNumber": "58647-frame-set",
+      "name": "lower section",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "front-bumper",
+      "sprue": "Frame parts",
+      "spruePartNumber": "58647-frame-set",
+      "name": "front bumper",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "body-posts",
+      "sprue": "Frame parts",
+      "spruePartNumber": "58647-frame-set",
+      "name": "body posts",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "arms",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "58647-suspension-set",
+      "name": "arms",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "cva-dampers",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "58647-suspension-set",
+      "name": "cva dampers",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "knuckles",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "58647-suspension-set",
+      "name": "knuckles",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "steering-tie-rod",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "58647-suspension-set",
+      "name": "steering tie rod",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "gear-diff",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "58647-drivetrain-set",
+      "name": "gear diff",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "universal-shafts",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "58647-drivetrain-set",
+      "name": "universal shafts",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "pinion-20t",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "58647-drivetrain-set",
+      "name": "pinion 20t",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "spur-52t",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "58647-drivetrain-set",
+      "name": "spur 52t",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "motor",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "motor",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "esc",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "esc",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "receiver",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "receiver",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "servo",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "servo",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "battery",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "battery",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "gyro",
+      "sprue": "Electronics (separate)",
+      "spruePartNumber": "58647-electronics-set",
+      "name": "gyro",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "60d-tires",
+      "sprue": "Wheels and tires (separate)",
+      "spruePartNumber": "58647-wheel-set",
+      "name": "60d tires",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "black-wheels",
+      "sprue": "Wheels and tires (separate)",
+      "spruePartNumber": "58647-wheel-set",
+      "name": "black wheels",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from M-07 Concept 58647 stock specification; exact molded-piece quantity not exposed by fused source mesh."
+    }
+  ],
+  "kitTools": [
+    {
+      "reference": "tool.set",
+      "name": "Cross wrench / hex tools",
+      "quantity": 1,
+      "partNumber": "58647-tools",
+      "includes": [
+        "cross wrench"
+      ],
+      "geometryState": "not-installed"
+    }
+  ],
+  "inventoryCoverage": {
+    "basis": "Tamiya M-07 Concept 58647: 332x164 mm, 225 mm (M) wheelbase, FWD front-midship, monocoque, gear diff, CVA dampers, 5.78:1 with 20T pinion; motor/tires/ESC/radio/battery sold separately and recorded as simulation-installed stock-equivalent setup.",
+    "partsArrayMeaning": "Installed stock assemblies incl. simulation electronics and drift gyro setup.",
+    "hardwareArrayMeaning": "Fasteners/small hardware groups for the kit.",
+    "stockSetMeaning": "Spare-part groups for 58647; internal electronics extracted as separate runtime meshes where geometry allows.",
+    "bodyShell": "Bare rolling chassis without body shell; no shell invented.",
+    "electronics": "Motor, ESC, receiver, servo, battery extracted by connected-component region classification; gyro catalogued as drift setup component (no separate mesh)."
+  },
+  "inventorySummary": {
+    "installedPartGroups": 16,
+    "hardwareReferenceGroups": 6,
+    "stockSetCount": 5,
+    "stockReferenceCount": 20,
+    "stockComponentRecordCount": 20,
+    "runtimeMeshCount": 10,
+    "connectedMeshIslandsInSource": 11200,
+    "warning": "Physical part count is catalogued from the kit manual and is independent of connected mesh island count."
+  },
+  "sourceCoverage": {
+    "mesh_count": 1,
+    "connected_component_islands": 11200,
+    "island_count_is_not_physical_part_count": true
+  },
+  "inventoryNotes": {
+    "sourceObjects": 1,
+    "integratedRuntimeMesh": "Chassis_Integrated",
+    "wheelMeshes": 4,
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "notes": [
+      "Source is one fused high-density mesh (13.87M polygons) generated with RC_1_10 template from a single image.",
+      "Wheels separated by component envelope and reconstructed as concentric profiles; internal electronics extracted by region classification; fragments fused to the monocoque stay in Chassis_Integrated.",
+      "No body shell in source."
+    ]
+  },
+  "renderParts": [
+    {
+      "name": "Battery",
+      "mesh": "Battery.mesh",
+      "pivot": [
+        0.0,
+        0.029995031654834747,
+        0.03501655533909798
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "Chassis_Integrated",
+      "mesh": "Chassis_Integrated.mesh",
+      "pivot": [
+        0.0,
+        -0.0027864237781614065,
+        -0.012665563262999058
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "ESC",
+      "mesh": "ESC.mesh",
+      "pivot": [
+        0.025331126525998116,
+        0.04191555827856064,
+        -0.023096026852726936
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "Motor",
+      "mesh": "Motor.mesh",
+      "pivot": [
+        0.0,
+        0.04936589300632477,
+        -0.0752483382821083
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "Receiver",
+      "mesh": "Receiver.mesh",
+      "pivot": [
+        -0.025331126525998116,
+        0.05234602838754654,
+        0.009685428813099861
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "Servo",
+      "mesh": "Servo.mesh",
+      "pivot": [
+        -0.022350991144776344,
+        0.04191555827856064,
+        -0.03501655533909798
+      ],
+      "spin": false,
+      "steer": false
+    },
+    {
+      "name": "Wheel_Front_Left",
+      "mesh": "Wheel_Front_Left.mesh",
+      "pivot": [
+        -0.07003311067819595,
+        0.029995031654834747,
+        -0.11250000447034836
+      ],
+      "spin": true,
+      "steer": true
+    },
+    {
+      "name": "Wheel_Front_Right",
+      "mesh": "Wheel_Front_Right.mesh",
+      "pivot": [
+        0.07003311067819595,
+        0.029995031654834747,
+        -0.11250000447034836
+      ],
+      "spin": true,
+      "steer": true
+    },
+    {
+      "name": "Wheel_Rear_Left",
+      "mesh": "Wheel_Rear_Left.mesh",
+      "pivot": [
+        -0.07003311067819595,
+        0.029995031654834747,
+        0.11249998956918716
+      ],
+      "spin": true,
+      "steer": false
+    },
+    {
+      "name": "Wheel_Rear_Right",
+      "mesh": "Wheel_Rear_Right.mesh",
+      "pivot": [
+        0.07003311067819595,
+        0.029995031654834747,
+        0.11249998956918716
+      ],
+      "spin": true,
+      "steer": false
+    }
+  ],
+  "collision": {
+    "type": "capsule",
+    "space": "game-local (front -Z, up +Y, origin at ground centre between the axles)",
+    "centerOffsetM": [
+      -0.000762,
+      0.080557,
+      -0.012665
+    ],
+    "halfExtentsM": [
+      0.087582,
+      0.080562,
+      0.162626
+    ],
+    "radiusM": 0.084955,
+    "segmentHalfLengthM": 0.077672,
+    "heightM": 0.161124,
+    "restitution": 0.25,
+    "source": "measured MRC1 render-mesh bounds"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "asphalt": 1.0,
+  "dirt": 0.58,
+  "grass": 0.42,
+  "gravityMps2": 9.81,
+  "carRadiusM": 0.17,
+  "carHeightM": 0.095,
+  "collisionSweepStepM": 0.0068
+}

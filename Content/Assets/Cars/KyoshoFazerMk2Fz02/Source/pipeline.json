@@ -1,0 +1,190 @@
+{
+  "model": "Kyosho FAZER Mk2 FZ02",
+  "target_wheelbase_m": 0.26,
+  "source_forward_axis": "+Y",
+  "source_left_axis": "-X",
+  "source_right_axis": "+X",
+  "root_yaw_offset_degrees": 180,
+  "source_origin": [
+    0,
+    -0.02,
+    0
+  ],
+  "wheel_radius_m": 0.033,
+  "wheel_width_m": 0.025,
+  "rim_radius_m": 0.024,
+  "spokes": 15,
+  "wheels": [
+    {
+      "name": "Wheel_Front_Left",
+      "center": [
+        -0.087,
+        0.11,
+        0.033
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Front_Right",
+      "center": [
+        0.087,
+        0.11,
+        0.033
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Rear_Left",
+      "center": [
+        -0.087,
+        -0.15,
+        0.033
+      ],
+      "steer": false
+    },
+    {
+      "name": "Wheel_Rear_Right",
+      "center": [
+        0.087,
+        -0.15,
+        0.033
+      ],
+      "steer": false
+    }
+  ],
+  "source_component_radius": 0.04,
+  "source_inner_x": 0.07,
+  "asset_name": "KyoshoFazerMk2Fz02",
+  "internal_parts": [
+    {
+      "name": "Battery",
+      "region": [
+        [
+          -0.085,
+          -0.015
+        ],
+        [
+          -0.13,
+          0.02
+        ],
+        [
+          0.01,
+          0.065
+        ]
+      ],
+      "pivot": [
+        -0.05,
+        -0.055,
+        0.037
+      ]
+    },
+    {
+      "name": "Motor",
+      "region": [
+        [
+          0.015,
+          0.075
+        ],
+        [
+          -0.125,
+          -0.045
+        ],
+        [
+          0.01,
+          0.065
+        ]
+      ],
+      "pivot": [
+        0.045,
+        -0.085,
+        0.037
+      ]
+    },
+    {
+      "name": "ESC",
+      "region": [
+        [
+          0.02,
+          0.07
+        ],
+        [
+          -0.04,
+          0.01
+        ],
+        [
+          0.01,
+          0.065
+        ]
+      ],
+      "pivot": [
+        0.045,
+        -0.015,
+        0.037
+      ]
+    },
+    {
+      "name": "Receiver",
+      "region": [
+        [
+          0.02,
+          0.065
+        ],
+        [
+          0.015,
+          0.055
+        ],
+        [
+          0.01,
+          0.065
+        ]
+      ],
+      "pivot": [
+        0.042,
+        0.035,
+        0.037
+      ]
+    },
+    {
+      "name": "Servo",
+      "region": [
+        [
+          0.0,
+          0.05
+        ],
+        [
+          0.05,
+          0.09
+        ],
+        [
+          0.01,
+          0.065
+        ]
+      ],
+      "pivot": [
+        0.025,
+        0.07,
+        0.037
+      ]
+    }
+  ],
+  "orientation_note": "Studio export front (foam bumper) at -X, length along X, battery longitudinal at -Y; staging copy baked to world and rotated -90 deg about Z (x'=y, y'=-x) so source forward is +Y, left -X (battery left), right +X, matching TT02/FlyingFish/M07Concept pipeline convention (root yaw 180). Lateral x scaled by 200/216.8=0.9225 so overall width is exactly 200 mm (generated outer |y|=108.4 mm); length/height/wheelbase untouched (376x110 mm, wheelbase 260 mm). Wheel centres x=+-87 mm (tread 174 mm), front y=+110, rear y=-150, source_origin y=-20 mm centres the axles.",
+  "collision": {
+    "type": "capsule",
+    "space": "game-local (front -Z, up +Y, origin at ground centre between the axles)",
+    "centerOffsetM": [
+      0.0,
+      0.054994,
+      -0.020537
+    ],
+    "halfExtentsM": [
+      0.0995,
+      0.054994,
+      0.187396
+    ],
+    "radiusM": 0.096515,
+    "segmentHalfLengthM": 0.090881,
+    "heightM": 0.109989,
+    "restitution": 0.25,
+    "source": "measured MRC1 render-mesh bounds"
+  }
+}

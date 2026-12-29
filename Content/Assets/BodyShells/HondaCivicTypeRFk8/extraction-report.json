@@ -1,0 +1,212 @@
+{
+  "source": "/Users/weslley/Cars/Honda Civic Type R FK8/FK8.obj",
+  "name": "HondaCivicTypeRFk8",
+  "objects_total": 33,
+  "polygons_total": 317030,
+  "removed": {
+    "interior": {
+      "objects": 2,
+      "polygons": 2848,
+      "names": [
+        "FK8.Needle.Tacho_CivicFK8_needle_tacho",
+        "Fk8.Steer_CivicFK8_steer"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 8,
+      "polygons": 123496,
+      "names": [
+        "FK8.Wheel.Bk.L_CivicFK8_wheel_19x9.001",
+        "FK8.Wheel.Bk.R_CivicFK8_wheel_19x9.003",
+        "FK8.Wheel.Ft.L_CivicFK8_wheel_19x9",
+        "FK8.Wheel.Ft.R_CivicFK8_wheel_19x9.002",
+        "FK8.WheelBrake.Bk.L_CivicFK8_brake_R",
+        "FK8.WheelBrake.Bk.R_CivicFK8_brake_R.001",
+        "FK8.WheelBrake.Ft.L_CivicFK8_brake_F",
+        "FK8.WheelBrake.Ft.R_CivicFK8_brake_F.001"
+      ]
+    }
+  },
+  "kept_objects": 23,
+  "kept_polygons": 107554,
+  "stripped_faces": {
+    "mechanical": 30245,
+    "interior": 52887
+  },
+  "source_frame": {
+    "widthAxis": "-x",
+    "frontAxis": "-y",
+    "upAxis": "+z"
+  },
+  "source_wheelbase": 2.5894729918896218,
+  "source_front_axle": 1.3150440499920715,
+  "source_rear_axle": -1.2744289418975505,
+  "source_ground": 0.00013990464503876865,
+  "source_front_axle_y": -1.3150440499920715,
+  "source_rear_axle_y": 1.2744289418975505,
+  "source_ground_z": 0.00013990464503876865,
+  "final_polygons": 30115,
+  "normalized_bounds": [
+    [
+      -0.37911874055862427,
+      0.3791188895702362
+    ],
+    [
+      -0.7837364077568054,
+      0.7824485301971436
+    ],
+    [
+      0.07245983928442001,
+      0.5041362643241882
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.7582376301288605,
+    "length": 1.566184937953949,
+    "height": 0.4316764250397682
+  },
+  "atlas_materials": [
+    "FK8.Paint",
+    "FK8.BlackMatt",
+    "FK8.Red",
+    "FK8.Carbon",
+    "FK8.Engine",
+    "FK8.Interior",
+    "FK8.Badge",
+    "FK8.Chrome",
+    "FK8.Grille",
+    "FK8.RedGloss",
+    "FK8.Interiorlights",
+    "FK8.HeadlightGlass",
+    "FK8.Gray",
+    "FK8.Brakelight",
+    "FK8.Headlight",
+    "FK8.HighBeam",
+    "FK8.Windshield",
+    "FK8.Signal.L",
+    "FK8.RunningLight",
+    "FK8.Signal.R",
+    "FK8.BlackGloss",
+    "FK8.Taillight",
+    "FK8.ReverseLight"
+  ],
+  "runtime_vertices": 90345,
+  "runtime_triangles": 30115,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.3677452506124973,
+    "segmentHalfLengthNormalized": 0.4153472183644772,
+    "centerForwardOffsetNormalized": -0.0006439387798309326,
+    "centerSideOffsetNormalized": 7.450580596923828e-08,
+    "heightNormalized": 0.4316764250397682,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "texture_refresh": {
+    "force_load": {
+      "forced_loaded": [],
+      "still_missing": [
+        "Render Result"
+      ],
+      "indexed_files": 0
+    },
+    "atlas_origins": {
+      "FK8.Paint": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.BlackMatt": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Red": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Carbon": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Engine": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Interior": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Badge": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Chrome": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Grille": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.RedGloss": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Interiorlights": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.HeadlightGlass": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Gray": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Brakelight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Headlight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.HighBeam": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Windshield": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Signal.L": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.RunningLight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Signal.R": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.BlackGloss": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.Taillight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "FK8.ReverseLight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      }
+    },
+    "summary": {
+      "manual-reproduction": 23
+    }
+  }
+}

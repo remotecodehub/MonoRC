@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "honda-civic-type-r-fk8",
+  "name": "HondaCivicTypeRFk8",
+  "displayName": "Honda Civic Type R FK8",
+  "title": "Honda Civic Type R FK8",
+  "author": "Nieve5677",
+  "sourceUrl": "https://skfb.ly/pPntO",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "Honda Civic Type R FK8",
+    "author": "Nieve5677",
+    "sourceUrl": "https://skfb.ly/pPntO",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/HondaCivicTypeRFk8_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.7582376301288605,
+    "length": 1.566184937953949,
+    "height": 0.4316764250397682,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.37911874055862427,
+        0.3791188895702362
+      ],
+      [
+        -0.7837364077568054,
+        0.7824485301971436
+      ],
+      [
+        0.07245983928442001,
+        0.5041362643241882
+      ]
+    ],
+    "space": "front +Y, ground z=0, wheelbase = 1",
+    "sourceFrame": {
+      "widthAxis": "-x",
+      "frontAxis": "-y",
+      "upAxis": "+z"
+    }
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.3677452506124973,
+    "segmentHalfLengthNormalized": 0.4153472183644772,
+    "centerForwardOffsetNormalized": -0.0006439387798309326,
+    "centerSideOffsetNormalized": 7.450580596923828e-08,
+    "heightNormalized": 0.4316764250397682,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.002,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests and binds to no chassis."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 3,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "FK8.Paint",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null,
+        "paintColorSrgb": "#0B0B0D",
+        "paintNote": "User chose black paint replacing the manual championship-white reproduction; red Type R accents, carbon, grille, glass and lights preserved."
+      },
+      {
+        "name": "FK8.BlackMatt",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Red",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Carbon",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Engine",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Interior",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Badge",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Chrome",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Grille",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.RedGloss",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Interiorlights",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.HeadlightGlass",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Gray",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Brakelight",
+        "atlasTile": [
+          5,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Headlight",
+        "atlasTile": [
+          6,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.HighBeam",
+        "atlasTile": [
+          7,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Windshield",
+        "atlasTile": [
+          0,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Signal.L",
+        "atlasTile": [
+          1,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.RunningLight",
+        "atlasTile": [
+          2,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Signal.R",
+        "atlasTile": [
+          3,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.BlackGloss",
+        "atlasTile": [
+          4,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.Taillight",
+        "atlasTile": [
+          5,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "FK8.ReverseLight",
+        "atlasTile": [
+          6,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      }
+    ],
+    "liveries": [],
+    "textureOriginSummary": {
+      "manual-reproduction": 23
+    },
+    "paintOverride": {
+      "material": "FK8.Paint",
+      "colorSrgb": "#0B0B0D",
+      "textureOrigin": "manual-reproduction",
+      "note": "User chose black paint replacing the manual championship-white reproduction; red Type R accents, carbon, grille, glass and lights preserved."
+    }
+  }
+}

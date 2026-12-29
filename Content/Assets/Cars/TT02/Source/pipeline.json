@@ -1,0 +1,190 @@
+{
+  "model": "Tamiya TT-02",
+  "target_wheelbase_m": 0.257,
+  "source_forward_axis": "+Y",
+  "source_left_axis": "-X",
+  "source_right_axis": "+X",
+  "root_yaw_offset_degrees": 180,
+  "source_origin": [
+    0,
+    -0.0355,
+    -0.103
+  ],
+  "wheel_radius_m": 0.0335,
+  "wheel_width_m": 0.027,
+  "rim_radius_m": 0.0255,
+  "spokes": 5,
+  "wheels": [
+    {
+      "name": "Wheel_Front_Left",
+      "center": [
+        -0.225,
+        0.324,
+        -0.0073
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Front_Right",
+      "center": [
+        0.225,
+        0.324,
+        -0.0073
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Rear_Left",
+      "center": [
+        -0.225,
+        -0.395,
+        -0.0073
+      ],
+      "steer": false
+    },
+    {
+      "name": "Wheel_Rear_Right",
+      "center": [
+        0.225,
+        -0.395,
+        -0.0073
+      ],
+      "steer": false
+    }
+  ],
+  "source_component_radius": 0.105,
+  "source_inner_x": 0.17,
+  "asset_name": "TT02",
+  "collision": {
+    "type": "capsule",
+    "space": "game-local (front -Z, up +Y, origin at ground centre between the axles)",
+    "centerOffsetM": [
+      0.0,
+      0.037539,
+      -0.012714
+    ],
+    "halfExtentsM": [
+      0.093924,
+      0.036831,
+      0.179038
+    ],
+    "radiusM": 0.091106,
+    "segmentHalfLengthM": 0.087932,
+    "heightM": 0.073663,
+    "restitution": 0.25,
+    "source": "measured MRC1 render-mesh bounds"
+  },
+  "internal_parts": [
+    {
+      "name": "Motor",
+      "region": [
+        [
+          0.044763,
+          0.173455
+        ],
+        [
+          -0.264909,
+          -0.057881
+        ],
+        [
+          -0.049844,
+          0.092837
+        ]
+      ],
+      "pivot": [
+        0.109109,
+        -0.161395,
+        0.008907
+      ]
+    },
+    {
+      "name": "Battery",
+      "region": [
+        [
+          -0.145479,
+          -0.039167
+        ],
+        [
+          -0.253718,
+          0.137955
+        ],
+        [
+          -0.049844,
+          0.078848
+        ]
+      ],
+      "pivot": [
+        -0.092323,
+        -0.057881,
+        0.000514
+      ]
+    },
+    {
+      "name": "ESC",
+      "region": [
+        [
+          0.050358,
+          0.173455
+        ],
+        [
+          -0.052286,
+          0.13236
+        ],
+        [
+          -0.049844,
+          0.092837
+        ]
+      ],
+      "pivot": [
+        0.111907,
+        0.040037,
+        0.008907
+      ]
+    },
+    {
+      "name": "Receiver",
+      "region": [
+        [
+          -0.067144,
+          0.067144
+        ],
+        [
+          0.149146,
+          0.255457
+        ],
+        [
+          -0.005082,
+          0.106825
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.202302,
+        0.022895
+      ]
+    },
+    {
+      "name": "Servo",
+      "region": [
+        [
+          -0.055953,
+          0.055953
+        ],
+        [
+          0.160337,
+          0.244267
+        ],
+        [
+          -0.049844,
+          0.022895
+        ]
+      ],
+      "pivot": [
+        0.0,
+        0.202302,
+        -0.013475
+      ]
+    }
+  ],
+  "internal_parts_note": "Partial rerun 2026-12-29 (staging): regions defined in assembly metres (front +Y, left -X, up +Z) from the current Chassis_Integrated layout and converted to source units with source=assembly/scale+source_origin, scale=0.257/0.719. Assembly-metre regions: Motor [[0.016, 0.062], [-0.082, -0.008], [0.019, 0.07]] pivot [0.039, -0.045, 0.04]; Battery [[-0.052, -0.014], [-0.078, 0.062], [0.019, 0.065]] pivot [-0.033, -0.008, 0.037]; ESC [[0.018, 0.062], [-0.006, 0.06], [0.019, 0.07]] pivot [0.04, 0.027, 0.04]; Receiver [[-0.024, 0.024], [0.066, 0.104], [0.035, 0.075]] pivot [0.0, 0.085, 0.045]; Servo [[-0.02, 0.02], [0.07, 0.1], [0.019, 0.045]] pivot [0.0, 0.085, 0.032]. Classification criteria identical to rc_split/classify.py (centroid in region, >=60% vertices inside, bbox <=1.6x region). Receiver sits on top of the steering servo (TT-02 layout); the generated mesh has no clean receiver box there, so Receiver/Servo are separated fragments of that stack, documented as such."
+}

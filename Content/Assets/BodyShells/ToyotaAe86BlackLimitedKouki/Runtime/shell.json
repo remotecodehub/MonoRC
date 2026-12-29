@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "toyota-ae86-black-limited-kouki",
+  "name": "ToyotaAe86BlackLimitedKouki",
+  "displayName": "Toyota AE86 Black Limited Kouki",
+  "title": "Toyota AE86 Black Limited Kouki",
+  "author": "Martin Trafas",
+  "sourceUrl": "https://skfb.ly/6XWyZ",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "Toyota AE86 Black Limited Kouki",
+    "author": "Martin Trafas",
+    "sourceUrl": "https://skfb.ly/6XWyZ",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/ToyotaAe86BlackLimitedKouki_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.7722747325897217,
+    "length": 1.6244094967842102,
+    "height": 0.43772267177700996,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.38614335656166077,
+        0.3861313760280609
+      ],
+      [
+        -0.8329535722732544,
+        0.7914559245109558
+      ],
+      [
+        0.052324604243040085,
+        0.49004727602005005
+      ]
+    ],
+    "space": "front +Y, ground z=0, wheelbase = 1",
+    "sourceFrame": {
+      "widthAxis": "-x",
+      "frontAxis": "-y",
+      "upAxis": "+z"
+    }
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.374553245306015,
+    "segmentHalfLengthNormalized": 0.4376515030860901,
+    "centerForwardOffsetNormalized": -0.020748823881149292,
+    "centerSideOffsetNormalized": -5.990266799926758e-06,
+    "heightNormalized": 0.43772267177700996,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.007,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests and binds to no chassis."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 3,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "Reflector",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "HeadlightLens",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "01_Primary",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Trim2",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "Trim2_diffuse.jpg"
+      },
+      {
+        "name": "Sticker1",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Sticker2",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "LampOrange",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "LampWhite",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "LampRedLight",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "LampRed",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "Trim1",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Trueno",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "Mirror",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "02_Secondary",
+        "atlasTile": [
+          5,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      {
+        "name": "Windows",
+        "atlasTile": [
+          6,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      {
+        "name": "LicensePlate",
+        "atlasTile": [
+          7,
+          1
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-texture",
+        "textureImage": "LicensePlate_Color.jpg"
+      },
+      {
+        "name": "Shadow",
+        "atlasTile": [
+          0,
+          2
+        ],
+        "uvPreserved": true,
+        "textureOrigin": "source-color",
+        "textureImage": null
+      }
+    ],
+    "liveries": [],
+    "textureOriginSummary": {
+      "source-color": 7,
+      "manual-reproduction": 8,
+      "source-texture": 2
+    }
+  }
+}

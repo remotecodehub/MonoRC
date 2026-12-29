@@ -485,3 +485,9 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Generated browser content
+Platforms/WebGL2/wwwroot/Content/
+
+# Shared Blender MCP configuration for VS Code
+!.vscode/mcp.json

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-ios</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <SupportedOSPlatformVersion>15.0</SupportedOSPlatformVersion>
+
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.iOS" Version="$(MonoGameVersion)" />
+  </ItemGroup>
+  <PropertyGroup>
+    <MonoGamePlatform>iOS</MonoGamePlatform>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Source/**/*.cs" />
+    <UpToDateCheckInput Include="../../Content/Assets/**/*" />
+  </ItemGroup>
+  <Import Project="../../Content/BuildContent.targets" />
+  <ItemGroup>
+    <EmbeddedResource Include="../../Source/Localization/Strings.resx" Link="Localization/Strings.resx" />
+    <EmbeddedResource Include="../../Source/Localization/Strings.pt-BR.resx" Link="Localization/Strings.pt-BR.resx" />
+  </ItemGroup>
+  <PropertyGroup>
+    <RootNamespace>MonoRC</RootNamespace>
+    <SatelliteResourceLanguages>pt-BR</SatelliteResourceLanguages>
+  </PropertyGroup>
+</Project>

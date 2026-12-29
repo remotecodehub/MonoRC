@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- Standard .NET resx localization. Strings.resx is the en-US fallback;
+       Strings.pt-BR.resx is the pt-BR satellite. -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType><xsd:choice maxOccurs="unbounded">
+        <xsd:element name="data"><xsd:complexType><xsd:sequence>
+          <xsd:element name="value" type="xsd:string" minOccurs="0" />
+        </xsd:sequence><xsd:attribute name="name" type="xsd:string" />
+        <xsd:attribute ref="xml:space" /></xsd:complexType></xsd:element>
+        <xsd:element name="resheader"><xsd:complexType><xsd:sequence>
+          <xsd:element name="value" type="xsd:string" minOccurs="0" />
+        </xsd:sequence><xsd:attribute name="name" type="xsd:string" /></xsd:complexType></xsd:element>
+      </xsd:choice></xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+
+  <data name="GameTitle" xml:space="preserve"><value>MonoRC</value></data>
+  <data name="GameTagline" xml:space="preserve"><value>Radio control drift racing</value></data>
+  <data name="PressAnyKey" xml:space="preserve"><value>Press any key</value></data>
+  <data name="SkipHint" xml:space="preserve"><value>Press any key to skip</value></data>
+  <data name="MenuGarage" xml:space="preserve"><value>Garage</value></data>
+  <data name="MenuRace" xml:space="preserve"><value>Race</value></data>
+  <data name="MenuEvents" xml:space="preserve"><value>Events</value></data>
+  <data name="MenuOptions" xml:space="preserve"><value>Options</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>Exit</value></data>
+  <data name="OptionsTitle" xml:space="preserve"><value>Options</value></data>
+  <data name="OptionLanguage" xml:space="preserve"><value>Language</value></data>
+  <data name="LanguageAuto" xml:space="preserve"><value>Automatic system</value></data>
+  <data name="LanguageEnglish" xml:space="preserve"><value>English en US</value></data>
+  <data name="LanguagePortuguese" xml:space="preserve"><value>Portugues pt BR</value></data>
+  <data name="OptionBack" xml:space="preserve"><value>Back</value></data>
+  <data name="OptionsHint" xml:space="preserve"><value>Left and Right change  Enter confirms  Esc goes back</value></data>
+  <data name="MenuHint" xml:space="preserve"><value>Arrows select  Enter confirms</value></data>
+  <data name="ComingSoon" xml:space="preserve"><value>Coming soon</value></data>
+  <data name="GarageTitle" xml:space="preserve"><value>Garage</value></data>
+  <data name="RaceTitle" xml:space="preserve"><value>Race</value></data>
+  <data name="EventsTitle" xml:space="preserve"><value>Events</value></data>
+  <data name="PlaceholderBody" xml:space="preserve"><value>This area is still under construction</value></data>
+  <data name="BackHint" xml:space="preserve"><value>Esc to go back</value></data>
+  <data name="IntroTagline" xml:space="preserve"><value>Drift  Gyro  Speed</value></data>
+</root>

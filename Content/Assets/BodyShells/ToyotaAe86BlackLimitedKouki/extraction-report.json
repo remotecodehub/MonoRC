@@ -1,0 +1,181 @@
+{
+  "source": "/Users/weslley/Cars/toyota-ae86-black-limited-kouki/source/AE86BlackLimited.fbx",
+  "name": "ToyotaAe86BlackLimitedKouki",
+  "objects_total": 12,
+  "polygons_total": 355796,
+  "removed": {
+    "interior": {
+      "objects": 2,
+      "polygons": 108373,
+      "names": [
+        "Interior",
+        "SteeringWheel"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 8,
+      "polygons": 137696,
+      "names": [
+        "FL_Caliper",
+        "FL_Wheel",
+        "FR_Caliper",
+        "FR_Wheel",
+        "RL_Caliper",
+        "RL_Wheel",
+        "RR_Caliper",
+        "RR_Wheel"
+      ]
+    }
+  },
+  "kept_objects": 2,
+  "kept_polygons": 109727,
+  "stripped_faces": {},
+  "source_frame": {
+    "widthAxis": "-x",
+    "frontAxis": "-y",
+    "upAxis": "+z"
+  },
+  "source_wheelbase": 2.389090764791079,
+  "source_front_axle": 1.4322012847270336,
+  "source_rear_axle": -0.9568894800640455,
+  "source_ground": 0.04884687066078186,
+  "source_front_axle_y": -1.4322012847270336,
+  "source_rear_axle_y": 0.9568894800640455,
+  "source_ground_z": 0.04884687066078186,
+  "final_polygons": 33769,
+  "normalized_bounds": [
+    [
+      -0.38614335656166077,
+      0.3861313760280609
+    ],
+    [
+      -0.8329535722732544,
+      0.7914559245109558
+    ],
+    [
+      0.052324604243040085,
+      0.49004727602005005
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.7722747325897217,
+    "length": 1.6244094967842102,
+    "height": 0.43772267177700996
+  },
+  "atlas_materials": [
+    "Reflector",
+    "HeadlightLens",
+    "01_Primary",
+    "Trim2",
+    "Sticker1",
+    "Sticker2",
+    "LampOrange",
+    "LampWhite",
+    "LampRedLight",
+    "LampRed",
+    "Trim1",
+    "Trueno",
+    "Mirror",
+    "02_Secondary",
+    "Windows",
+    "LicensePlate",
+    "Shadow"
+  ],
+  "runtime_vertices": 144762,
+  "runtime_triangles": 48254,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.374553245306015,
+    "segmentHalfLengthNormalized": 0.4376515030860901,
+    "centerForwardOffsetNormalized": -0.020748823881149292,
+    "centerSideOffsetNormalized": -5.990266799926758e-06,
+    "heightNormalized": 0.43772267177700996,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "texture_refresh": {
+    "force_load": {
+      "forced_loaded": [],
+      "still_missing": [
+        "Render Result"
+      ],
+      "indexed_files": 47
+    },
+    "atlas_origins": {
+      "Reflector": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "HeadlightLens": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "01_Primary": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Trim2": {
+        "textureOrigin": "source-texture",
+        "textureImage": "Trim2_diffuse.jpg"
+      },
+      "Sticker1": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Sticker2": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "LampOrange": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "LampWhite": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "LampRedLight": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "LampRed": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "Trim1": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Trueno": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "Mirror": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "02_Secondary": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Windows": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "LicensePlate": {
+        "textureOrigin": "source-texture",
+        "textureImage": "LicensePlate_Color.jpg"
+      },
+      "Shadow": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      }
+    },
+    "summary": {
+      "source-color": 7,
+      "manual-reproduction": 8,
+      "source-texture": 2
+    }
+  }
+}

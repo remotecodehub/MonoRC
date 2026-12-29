@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "audi90-quattro-imsa-gto",
+  "name": "Audi90QuattroImsaGto",
+  "displayName": "1989 Audi 90 quattro IMSA GTO",
+  "title": "1989 Audi 90 quattro IMSA GTO",
+  "author": "Dave Love SketchFab",
+  "sourceUrl": "https://skfb.ly/pQpwQ",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "1989 Audi 90 quattro IMSA GTO",
+    "author": "Dave Love SketchFab",
+    "sourceUrl": "https://skfb.ly/pQpwQ",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/Audi90QuattroImsaGto_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.7954052090644836,
+    "length": 1.6947699189186096,
+    "height": 0.6053507514297962,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.3976905345916748,
+        0.39771467447280884
+      ],
+      [
+        -0.8549187183380127,
+        0.8398512005805969
+      ],
+      [
+        0.031415145844221115,
+        0.6367658972740173
+      ]
+    ]
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.38577152639627454,
+    "segmentHalfLengthNormalized": 0.46161343306303027,
+    "centerForwardOffsetNormalized": -0.007533758878707886,
+    "centerSideOffsetNormalized": 1.2069940567016602e-05,
+    "heightNormalized": 0.6053507514297962,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.012,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 2,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "AUDI_90_PAINT.002",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_MISC.002",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_TAILLIGHTS.002",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_LIGHTS.002",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "GENERIC_WINDOWS.002",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_BADGES.002",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_CARBON.002",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "wiper.002",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_PAINT_SILVER.002",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_PAINT_BLACK.002",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "AUDI_90_KEVLAR.002",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "GENERIC_MIRROR_SKIN.002",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "mirror.002",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true
+      }
+    ],
+    "liveries": []
+  }
+}

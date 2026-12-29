@@ -1,0 +1,53 @@
+{
+  "format": "MRC1",
+  "axis": "X,Z,-Y",
+  "scale": 0.1,
+  "surfaceMeshes": {
+    "asphalt": "asphalt.mesh",
+    "dirt": "dirt.mesh",
+    "grass": "grass.mesh"
+  },
+  "collisionMesh": "collision.mesh",
+  "collisionObjects": [
+    "Rails_03*",
+    "guardrail*",
+    "fence*",
+    "post*",
+    "pole*",
+    "sign*",
+    "barrier*",
+    "cone*",
+    "flag*",
+    "banner*",
+    "board*",
+    "monorc_collision=true"
+  ],
+  "surfaceGrip": {
+    "asphalt": 1.0,
+    "dirt": 0.58,
+    "grass": 0.42
+  },
+  "files": [
+    "asphalt.mesh",
+    "asphalt.png",
+    "collision.mesh",
+    "decals.mesh",
+    "decals.png",
+    "dirt.mesh",
+    "dirt.png",
+    "foliage.mesh",
+    "foliage.png",
+    "grass.mesh",
+    "grass.png",
+    "metal.mesh",
+    "metal.png",
+    "route.json",
+    "surfaces.json"
+  ],
+  "surfaceTextures": {
+    "asphalt": "asphalt.png",
+    "dirt": "dirt.png",
+    "grass": "grass.png"
+  },
+  "physicsConfig": "surfaces.json"
+}

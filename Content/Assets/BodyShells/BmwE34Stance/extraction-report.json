@@ -1,0 +1,276 @@
+{
+  "source": "/Users/weslley/Cars/bmw-e34-stance-style/source/sketchfab e34.fbx",
+  "name": "BmwE34Stance",
+  "objects_total": 16,
+  "polygons_total": 67038,
+  "removed": {
+    "interior": {
+      "objects": 1,
+      "polygons": 1296,
+      "names": [
+        "focus int"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 8,
+      "polygons": 51920,
+      "names": [
+        "wheel FL",
+        "wheel FR",
+        "wheel RL",
+        "wheel RR",
+        "brake RR",
+        "brake RL",
+        "brake FR",
+        "brake FL"
+      ]
+    }
+  },
+  "kept_objects": 7,
+  "kept_polygons": 13822,
+  "stripped_faces": {},
+  "source_frame": {
+    "widthAxis": "+x",
+    "frontAxis": "+y",
+    "upAxis": "+z"
+  },
+  "source_wheelbase": 2.800515129980933,
+  "source_front_axle": 1.4120815654444787,
+  "source_rear_axle": -1.3884335645364543,
+  "source_ground": 0.0039042828138917685,
+  "source_front_axle_y": 1.4120815654444787,
+  "source_rear_axle_y": -1.3884335645364543,
+  "source_ground_z": 0.0039042828138917685,
+  "final_polygons": 13822,
+  "normalized_bounds": [
+    [
+      -0.3259442150592804,
+      0.31784263253211975
+    ],
+    [
+      -0.8223446011543274,
+      0.7434045672416687
+    ],
+    [
+      0.047731105238199234,
+      0.4693218767642975
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.6437868475914001,
+    "length": 1.565749168395996,
+    "height": 0.42159077152609825
+  },
+  "atlas_materials": [
+    "headlight",
+    "headlight signal lights",
+    "bmw logo",
+    "body paint",
+    "body plastic",
+    "body focus",
+    "win frame",
+    "win",
+    "body chrome",
+    "mirror",
+    "body print",
+    "alum",
+    "Material.001",
+    "Material.013",
+    "Material.003",
+    "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b",
+    "number_texture",
+    "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.001",
+    "number_texture.001",
+    "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.002"
+  ],
+  "runtime_vertices": 65952,
+  "runtime_triangles": 21984,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.31223662108182904,
+    "segmentHalfLengthNormalized": 0.470637963116169,
+    "centerForwardOffsetNormalized": -0.039470016956329346,
+    "centerSideOffsetNormalized": -0.004050791263580322,
+    "heightNormalized": 0.42159077152609825,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "texture_refresh": {
+    "force_load": {
+      "forced_loaded": [
+        {
+          "referenced": "bbs logo.jpg",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/bbslogo.jpeg",
+          "size": [
+            600,
+            600
+          ]
+        },
+        {
+          "referenced": "bbslogo.jpeg",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/bbslogo.jpeg",
+          "size": [
+            600,
+            600
+          ]
+        },
+        {
+          "referenced": "bmwlogo.png",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/bmwlogo.png",
+          "size": [
+            2500,
+            2500
+          ]
+        },
+        {
+          "referenced": "license_albedo_myedsu_GB.png",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/license_albedo_myedsu_GB.png",
+          "size": [
+            2560,
+            1148
+          ]
+        },
+        {
+          "referenced": "lights.png",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/lights.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "referenced": "lightsk.png",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/lights.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "referenced": "number_frame_tex_sketch.png.001",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/number_frame_tex_sketch.png",
+          "size": [
+            2000,
+            1328
+          ]
+        },
+        {
+          "referenced": "number_frame_tex_sketch.png.002",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/number_frame_tex_sketch.png",
+          "size": [
+            2000,
+            1328
+          ]
+        },
+        {
+          "referenced": "number_frame_tex_sketch.png.003",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/number_frame_tex_sketch.png",
+          "size": [
+            2000,
+            1328
+          ]
+        },
+        {
+          "referenced": "tree.jpg",
+          "loaded": "/Users/weslley/Cars/bmw-e34-stance-style/textures/tree.jpeg",
+          "size": [
+            504,
+            896
+          ]
+        }
+      ],
+      "still_missing": [
+        "Render Result"
+      ],
+      "indexed_files": 9
+    },
+    "atlas_origins": {
+      "headlight": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.002"
+      },
+      "headlight signal lights": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.002"
+      },
+      "bmw logo": {
+        "textureOrigin": "source-texture",
+        "textureImage": "bmwlogo.png.001"
+      },
+      "body paint": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "body plastic": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "body focus": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "win frame": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "win": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "body chrome": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "mirror": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "body print": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "alum": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Material.001": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.001"
+      },
+      "Material.013": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights.png.001"
+      },
+      "Material.003": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b": {
+        "textureOrigin": "source-texture",
+        "textureImage": "license_albedo_myedsu_GB.png.001"
+      },
+      "number_texture": {
+        "textureOrigin": "source-texture",
+        "textureImage": "number_frame_tex_sketch.png"
+      },
+      "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.001": {
+        "textureOrigin": "source-texture",
+        "textureImage": "license_albedo_myedsu_GB.png.001"
+      },
+      "number_texture.001": {
+        "textureOrigin": "source-texture",
+        "textureImage": "number_frame_tex_sketch.png"
+      },
+      "\u041c\u0430\u0442\u0435\u0440\u0438\u0430\u043b.002": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      }
+    },
+    "summary": {
+      "source-texture": 9,
+      "source-color": 8,
+      "manual-reproduction": 3
+    }
+  }
+}

@@ -6,6 +6,9 @@
   </Configurations>
   <Folder Name="/Platforms/">
     <Project Path="Platforms/DesktopGL/MonoRC.DesktopGL.csproj" />
+    <Project Path="Platforms/Android/MonoRC.Android.csproj" />
+    <Project Path="Platforms/iOS/MonoRC.iOS.csproj" />
+    <Project Path="Platforms/WebGL2/MonoRC.WebGL2.csproj" />
   </Folder>
   <Project Path="Content/Content.csproj" />
 </Solution>

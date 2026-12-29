@@ -1,0 +1,1829 @@
+{
+  "schemaVersion": 2,
+  "model": {
+    "manufacturer": "Tamiya",
+    "platform": "TT-02",
+    "name": "TT-02 1:10 stock chassis",
+    "configuration": "ready-to-run simulation using stock-equivalent chassis parts",
+    "baseKit": {
+      "itemNumber": "11053610",
+      "name": "RCC TT-02 Chassis"
+    },
+    "referenceVariant": {
+      "itemNumber": "58730",
+      "name": "Toyota Celica GT-Four RC (ST185) (TT-02)",
+      "purpose": "257 mm wheelbase and 67 x 27 mm tire dimensions"
+    },
+    "realProductNote": "The base TT-02 is an assembly-kit chassis. A battery, charger, radio and ESC are listed as separately required on the reference variant. This manifest supplies their stock-equivalent simulation settings."
+  },
+  "orientation": {
+    "sourceForward": "+Y",
+    "sourceLeft": "-X",
+    "sourceRight": "+X",
+    "sourceUp": "+Z",
+    "gameForward": "+Z",
+    "gameLeft": "+X",
+    "gameRight": "-X",
+    "sourceToGameVertexAxes": [
+      "+X",
+      "+Z",
+      "-Y"
+    ],
+    "vehicleRootYawOffsetDegrees": 180,
+    "evidence": "The supplied mesh is facing +Y at its front bumper and front steering axle. With the car facing +Y and Z up, vehicle left is source -X. The battery is on -X and the motor is on +X, matching Tamiya."
+  },
+  "dimensions": {
+    "wheelbaseM": 0.257,
+    "tireDiameterM": 0.067,
+    "tireWidthM": 0.027,
+    "wheelRadiusM": 0.0335,
+    "renderedWheelRadiusM": 0.0335,
+    "renderedWheelWidthM": 0.027,
+    "wheelbaseSourceUnits": 0.7190000000000001,
+    "sourceToScaleFactor": 0.3574408901251738,
+    "lengthM": 0.45,
+    "widthM": 0.187,
+    "heightM": 0.136,
+    "lengthWidthHeightBasis": "Tamiya 58730 Toyota Celica GT-Four RC (ST185) (TT-02) reference variant, with body shell fitted (450x187x136 mm, wheelbase 257 mm).",
+    "chassisOnlyLengthM": 0.407,
+    "chassisOnlyWidthM": 0.184,
+    "chassisOnlyBasis": "Tamiya 57984 TT-02 Chassis Set (Factory Finished): 407x184 mm, wheelbase 257 mm, 67x27 mm tires.",
+    "treadFrontM": 0.1608,
+    "treadRearM": 0.1608,
+    "treadBasis": "Measured from rendered wheel pivots (+/-80.424 mm); outer tire width 187.8 mm matches the 187 mm reference width.",
+    "weightKgApprox": 1.27,
+    "weightBasis": "Estimate: retailer specification for TT-02 kits (1.27 kg); Tamiya does not publish a running weight for 58730, and battery/radio are not included, so treat as approximate kit weight, not ready-to-run weight.",
+    "renderedChassisBoundsM": [
+      0.35808,
+      0.18785,
+      0.07366
+    ],
+    "renderedBoundsBasis": "Measured union bounds of the rendered chassis+wheels (length x width x height); generated proportions are shorter/lower than the real car with shell, scale is anchored on the 257 mm wheelbase."
+  },
+  "powertrain": {
+    "driveType": "shaft-driven 4WD",
+    "motor": {
+      "name": "540-J brushed motor",
+      "partNumber": "53689",
+      "quantity": 1,
+      "turns": 27,
+      "nominalVoltageV": 7.2,
+      "noLoadRpm": 14500,
+      "maximumTorqueAtVoltageV": 7.2,
+      "currentAtMaximumTorqueA": 7.9,
+      "positionSide": "right",
+      "maximumTorqueNm": 0.025
+    },
+    "battery": {
+      "name": "Tamiya 7.2 V battery pack simulation",
+      "quantity": 1,
+      "nominalVoltageV": 7.2,
+      "positionSide": "left",
+      "includedInBaseKit": false,
+      "simulationInstalled": true
+    },
+    "gearing": {
+      "pinionTeeth": 22,
+      "spurTeeth": 70,
+      "internalReduction": 2.6,
+      "overallRatio": 8.27,
+      "ratioDerivation": "(70 / 22) * 2.6"
+    },
+    "speedCalculation": {
+      "formula": "(motorNoLoadRpm / 60 / overallRatio) * PI * tireDiameterM",
+      "basis": "Theoretical unloaded speed at the Tamiya 540-J 7.2 V no-load RPM",
+      "theoreticalNoLoadMps": 6.1509,
+      "theoreticalNoLoadKph": 22.1431,
+      "loadedVehicleSpeedIsLower": true
+    },
+    "esc": {
+      "name": "Tamiya TBLE-02S electronic speed controller (stock-equivalent, simulation installed)",
+      "partNumber": "45059 set component",
+      "quantity": 1,
+      "positionSide": "right, ahead of motor",
+      "includedInBaseKit": false,
+      "simulationInstalled": true,
+      "note": "Base TT-02 chassis kit requires an ESC separately. TBLE-02S is the Tamiya stock-equivalent from the FineSpec 2.4GHz set 45059 (brushed 540 compatible, 45x34x25 mm); some 58730 distributions bundle a HobbyWing THW 1060 instead. Geometry separated as ESC render part."
+    },
+    "servo": {
+      "name": "Tamiya TSU-03 standard steering servo (stock-equivalent, simulation installed)",
+      "quantity": 1,
+      "positionSide": "front centre",
+      "includedInBaseKit": false,
+      "simulationInstalled": true,
+      "note": "Standard-size servo from Tamiya FineSpec set 45059; kit requires a steering servo separately. Geometry separated as Servo render part (fragments of the servo/steering stack in the generated mesh)."
+    },
+    "receiver": {
+      "name": "Tamiya TRU-08 FineSpec 2.4GHz 2-channel receiver (stock-equivalent, simulation installed)",
+      "quantity": 1,
+      "channels": 2,
+      "band": "2.4GHz",
+      "positionSide": "front centre, on top of steering servo",
+      "includedInBaseKit": false,
+      "simulationInstalled": true,
+      "note": "Receiver from Tamiya FineSpec set 45059, mounted on top of the steering servo per TT-02 layout. The generated mesh has no clean receiver box; Receiver render part is the separated upper fragments of that stack."
+    },
+    "radio": {
+      "name": "Tamiya TTU-08 FineSpec 2.4GHz 2-channel transmitter (stock-equivalent)",
+      "quantity": 1,
+      "channels": 2,
+      "band": "2.4GHz",
+      "includedInBaseKit": false,
+      "simulationInstalled": true,
+      "note": "Transmitter from Tamiya FineSpec set 45059; not part of the car geometry (not-in-source), catalogued as the stock-equivalent radio."
+    }
+  },
+  "controls": {
+    "accelerate": [
+      "W",
+      "Up"
+    ],
+    "brake": [
+      "S",
+      "Down"
+    ],
+    "reverse": [
+      "X"
+    ],
+    "steerLeft": [
+      "Left"
+    ],
+    "steerRight": [
+      "Right"
+    ],
+    "selectOnroad": [
+      "O"
+    ],
+    "selectDrift": [
+      "D"
+    ],
+    "cycleDrivingCamera": [
+      "C"
+    ],
+    "pausePreview": [
+      "Space"
+    ],
+    "resetPreview": [
+      "R"
+    ],
+    "drivingCameras": [
+      "Follow Person",
+      "First Person"
+    ],
+    "autoPreviewResumeIdleSeconds": 10
+  },
+  "profiles": {
+    "default": "onroad",
+    "onroad": {
+      "name": "Onroad",
+      "maxSpeedFactor": 0.45,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.4,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.8,
+      "maxSteeringDegrees": 25,
+      "steeringRateDegreesPerSecond": 28,
+      "steeringReturnDegreesPerSecond": 36,
+      "lateralGripMps2": 5.2,
+      "driftSlipRatio": 0.0,
+      "yawAssist": 0.0,
+      "rearSlipSpeedThresholdMps": 0.0,
+      "rearSlipMaxAngleDegrees": 0.0,
+      "rearSlipOscillationHz": 0.0,
+      "rearSlipDampingRatio": 1.0,
+      "rearSlipBehavior": "No rear slip; front axle responds to steering input.",
+      "gyro": {
+        "enabled": false,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0,
+        "maxCorrectionDegrees": 0,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0,
+        "yawRateDamping": 0
+      },
+      "tires": {
+        "name": "stock onroad tires",
+        "frontGripCoefficient": 1.0,
+        "rearGripCoefficient": 1.0
+      },
+      "steeringSpeedReferenceMps": 1.4,
+      "steeringSpeedSensitivity": 0.38,
+      "courseRateResponseDegreesPerSecond2": 65,
+      "steeringReversalRateDegreesPerSecond": 72,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 230,
+      "rearSlipReversalRateMultiplier": 1
+    },
+    "drift": {
+      "name": "Drift",
+      "maxSpeedFactor": 0.5,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.5,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.65,
+      "maxSteeringDegrees": 28,
+      "steeringRateDegreesPerSecond": 34,
+      "steeringReturnDegreesPerSecond": 34,
+      "lateralGripMps2": 5.8,
+      "driftSlipRatio": 0.34,
+      "yawAssist": 0.12,
+      "rearSlipSpeedThresholdMps": 1.5,
+      "rearSlipMaxAngleDegrees": 28.0,
+      "rearSlipOscillationHz": 1.7,
+      "rearSlipDampingRatio": 0.48,
+      "rearSlipBehavior": "Speed-scaled underdamped rear slip; the front axle follows steering input and countersteer balances the travel line.",
+      "countersteerRule": {
+        "rearSlipDirection": "The rear axle swings toward one side as speed and slip increase.",
+        "frontCountersteer": "The front wheels pull toward the opposite side of rear slip.",
+        "countersteerResistanceMultiplier": 1.5,
+        "playerAcceptance": "When the player steers into the direction indicated by the front wheels, sustain and shape a smooth, visually pleasing drift instead of snapping the chassis.",
+        "balance": "Use front steering to balance the rear slip and keep the travel line readable."
+      },
+      "gyro": {
+        "enabled": true,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0.8,
+        "maxCorrectionDegrees": 24,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0.65,
+        "yawRateDamping": 0.55,
+        "behavior": "Gyro reads yaw rate/slip angle and counter-steers the front wheels opposite the rear slip so they point along the travel direction while the nose stays angled into the turn; heading and course rotate together at the held drift angle, summed with driver input and capped by maxCorrectionDegrees."
+      },
+      "tires": {
+        "name": "hard-compound drift tires (simulation setup)",
+        "frontGripCoefficient": 0.85,
+        "rearGripCoefficient": 0.4,
+        "behavior": "Hard-compound drift tires: rear lateral grip reduced so the rear axle breaks away, front grip kept higher so steering/gyro correction retains authority."
+      },
+      "steeringSpeedReferenceMps": 1.5,
+      "steeringSpeedSensitivity": 0.4,
+      "courseRateResponseDegreesPerSecond2": 60,
+      "steeringReversalRateDegreesPerSecond": 88,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 245,
+      "rearSlipReversalRateMultiplier": 2.2
+    }
+  },
+  "parts": [
+    {
+      "id": "chassis.lower-deck",
+      "name": "Lower deck",
+      "quantity": 1,
+      "partNumber": "51532",
+      "system": "chassis",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "51532"
+      ]
+    },
+    {
+      "id": "chassis.front-bumper",
+      "name": "Urethane front bumper",
+      "quantity": 1,
+      "partNumber": "16275067",
+      "system": "chassis",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "16275067"
+      ]
+    },
+    {
+      "id": "chassis.body-mount-front-left",
+      "name": "Front left body mount",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "body-mounts",
+      "side": "left",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "chassis.body-mount-front-right",
+      "name": "Front right body mount",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "body-mounts",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "chassis.body-mount-rear-left",
+      "name": "Rear left body mount",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "body-mounts",
+      "side": "left",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "chassis.body-mount-rear-right",
+      "name": "Rear right body mount",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "body-mounts",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "powertrain.motor",
+      "name": "540-J brushed motor, 27T",
+      "quantity": 1,
+      "partNumber": "53689",
+      "system": "powertrain",
+      "side": "right",
+      "sourceObject": "Motor",
+      "geometryState": "separate"
+    },
+    {
+      "id": "powertrain.motor-plate",
+      "name": "Motor plate",
+      "quantity": 1,
+      "partNumber": "14305125",
+      "system": "powertrain",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "MA9"
+      ]
+    },
+    {
+      "id": "powertrain.battery",
+      "name": "7.2 V battery pack simulation",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "power",
+      "side": "left",
+      "sourceObject": "Battery",
+      "geometryState": "separate",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "powertrain.esc",
+      "name": "Tamiya TBLE-02S ESC (stock-equivalent, simulation installed)",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "radio-control",
+      "side": "center",
+      "sourceObject": "ESC",
+      "geometryState": "separate",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "powertrain.receiver",
+      "name": "Tamiya TRU-08 FineSpec receiver (stock-equivalent, simulation installed)",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "radio-control",
+      "side": "center",
+      "sourceObject": "Receiver",
+      "geometryState": "separate",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "powertrain.steering-servo",
+      "name": "Tamiya TSU-03 steering servo (stock-equivalent, simulation installed)",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "radio-control",
+      "side": "center",
+      "sourceObject": "Servo",
+      "geometryState": "separate",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "radio.transmitter",
+      "name": "Tamiya TTU-08 FineSpec transmitter (stock-equivalent)",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "radio-control",
+      "side": "external",
+      "sourceObject": null,
+      "geometryState": "not-in-source",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "powertrain.front-differential",
+      "name": "Front 4-bevel differential",
+      "quantity": 1,
+      "partNumber": "51531",
+      "system": "powertrain",
+      "side": "front-center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "GB1",
+        "GB2",
+        "GB4",
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "id": "powertrain.rear-differential",
+      "name": "Rear 4-bevel differential",
+      "quantity": 1,
+      "partNumber": "51531",
+      "system": "powertrain",
+      "side": "rear-center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "GB1",
+        "GB2",
+        "GB4",
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "id": "powertrain.propeller-shaft",
+      "name": "Center propeller shaft",
+      "quantity": 1,
+      "partNumber": "50594",
+      "system": "powertrain",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "powertrain.spur-gear",
+      "name": "70T spur gear",
+      "quantity": 1,
+      "partNumber": "51531",
+      "system": "powertrain",
+      "side": "center-right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "GB5"
+      ]
+    },
+    {
+      "id": "powertrain.pinion-gear",
+      "name": "22T pinion gear",
+      "quantity": 1,
+      "partNumber": "50357",
+      "system": "powertrain",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "MA8"
+      ]
+    },
+    {
+      "id": "suspension.front-upper-arms",
+      "name": "Front upper suspension arms",
+      "quantity": 2,
+      "partNumber": "51527",
+      "system": "front-suspension",
+      "side": "left-and-right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "suspension.front-lower-arms",
+      "name": "Front lower suspension arms",
+      "quantity": 2,
+      "partNumber": "51527",
+      "system": "front-suspension",
+      "side": "left-and-right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "suspension.rear-upper-arms",
+      "name": "Rear upper suspension arms",
+      "quantity": 2,
+      "partNumber": "51528",
+      "system": "rear-suspension",
+      "side": "left-and-right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "suspension.rear-lower-arms",
+      "name": "Rear lower suspension arms",
+      "quantity": 2,
+      "partNumber": "51528",
+      "system": "rear-suspension",
+      "side": "left-and-right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "suspension.uprights",
+      "name": "Front and rear uprights",
+      "quantity": 4,
+      "partNumber": "51527",
+      "system": "suspension",
+      "side": "four-corners",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "suspension.dampers",
+      "name": "Friction dampers and springs",
+      "quantity": 4,
+      "partNumber": "19805699",
+      "system": "suspension",
+      "side": "four-corners",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "B Parts"
+      ]
+    },
+    {
+      "id": "steering.linkage",
+      "name": "Three-piece front steering linkage",
+      "quantity": 3,
+      "partNumber": "51527",
+      "system": "steering",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "A Parts",
+        "P Parts"
+      ]
+    },
+    {
+      "id": "wheel.front-left.rim",
+      "name": "Front left rim",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "wheel",
+      "side": "left",
+      "positionSource": [
+        -0.225,
+        0.324,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Rear_Right",
+      "runtimeMesh": "Wheel_Rear_Right.mesh",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.front-left.tire",
+      "name": "Front left tire",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "tire",
+      "side": "left",
+      "positionSource": [
+        -0.225,
+        0.324,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Rear_Right",
+      "runtimeMesh": "Wheel_Rear_Right.mesh",
+      "material": "RC_Wheel_Rubber",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.front-right.rim",
+      "name": "Front right rim",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "wheel",
+      "side": "right",
+      "positionSource": [
+        0.225,
+        0.324,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Rear_Left",
+      "runtimeMesh": "Wheel_Rear_Left.mesh",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.front-right.tire",
+      "name": "Front right tire",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "tire",
+      "side": "right",
+      "positionSource": [
+        0.225,
+        0.324,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Rear_Left",
+      "runtimeMesh": "Wheel_Rear_Left.mesh",
+      "material": "RC_Wheel_Rubber",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.rear-left.rim",
+      "name": "Rear left rim",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "wheel",
+      "side": "left",
+      "positionSource": [
+        -0.225,
+        -0.395,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Front_Right",
+      "runtimeMesh": "Wheel_Front_Right.mesh",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.rear-left.tire",
+      "name": "Rear left tire",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "tire",
+      "side": "left",
+      "positionSource": [
+        -0.225,
+        -0.395,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Front_Right",
+      "runtimeMesh": "Wheel_Front_Right.mesh",
+      "material": "RC_Wheel_Rubber",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.rear-right.rim",
+      "name": "Rear right rim",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "wheel",
+      "side": "right",
+      "positionSource": [
+        0.225,
+        -0.395,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Front_Left",
+      "runtimeMesh": "Wheel_Front_Left.mesh",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "wheel.rear-right.tire",
+      "name": "Rear right tire",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "tire",
+      "side": "right",
+      "positionSource": [
+        0.225,
+        -0.395,
+        -0.0073
+      ],
+      "sourceObject": "Wheel_Front_Left",
+      "runtimeMesh": "Wheel_Front_Left.mesh",
+      "material": "RC_Wheel_Rubber",
+      "geometryState": "combined-wheel-runtime-geometry",
+      "stockReferences": [
+        "Wheel x4",
+        "Tire x4"
+      ]
+    },
+    {
+      "id": "chassis.antenna-pipe",
+      "name": "Antenna pipe",
+      "quantity": 1,
+      "partNumber": "16095010",
+      "system": "radio-control",
+      "side": "rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "16095010"
+      ]
+    },
+    {
+      "id": "chassis.caution-sticker",
+      "name": "Caution sticker",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "decoration",
+      "side": "chassis",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated"
+    },
+    {
+      "id": "body.shell",
+      "name": "Body shell, body variant dependent",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "body",
+      "side": "all",
+      "sourceObject": null,
+      "geometryState": "not-in-source",
+      "includedInBaseKit": false
+    },
+    {
+      "id": "electronics.gyro",
+      "name": "Drift gyro, heading-hold (drift setup)",
+      "quantity": 1,
+      "partNumber": "gyro-generic",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued",
+      "stockReferences": [
+        "gyro"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "reference": "BB1",
+      "name": "1280 ball bearing",
+      "quantity": 4,
+      "partNumber": "19415929",
+      "system": "bearings"
+    },
+    {
+      "reference": "BB2",
+      "name": "1150 plastic bearing",
+      "quantity": 4,
+      "partNumber": "10555015",
+      "system": "bearings"
+    },
+    {
+      "reference": "BB3",
+      "name": "1050 plastic bearing",
+      "quantity": 8,
+      "partNumber": "51239",
+      "system": "bearings"
+    },
+    {
+      "reference": "MA1",
+      "name": "3x15 mm tapping screw",
+      "quantity": 4,
+      "partNumber": "50583",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA2",
+      "name": "3x10 mm tapping screw",
+      "quantity": 31,
+      "partNumber": "50577",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA3",
+      "name": "3x10 mm countersunk tapping screw",
+      "quantity": 7,
+      "partNumber": "50578",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA4",
+      "name": "3x8 mm black screw",
+      "quantity": 2,
+      "partNumber": "19805853",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA5",
+      "name": "2x8 mm tapping screw",
+      "quantity": 8,
+      "partNumber": "50573",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA6",
+      "name": "3x3 mm grub screw",
+      "quantity": 1,
+      "partNumber": "50576",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA7",
+      "name": "2x10 mm shaft",
+      "quantity": 5,
+      "partNumber": "50594",
+      "system": "shafts",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA8",
+      "name": "22T pinion gear",
+      "quantity": 1,
+      "partNumber": "50357",
+      "system": "gearing",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MA9",
+      "name": "Motor plate",
+      "quantity": 1,
+      "partNumber": "14305125",
+      "system": "powertrain",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB1",
+      "name": "3x12 mm tapping screw",
+      "quantity": 4,
+      "partNumber": "19805629",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB2",
+      "name": "3x10 mm hex-head tapping screw",
+      "quantity": 8,
+      "partNumber": "50822",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB3",
+      "name": "3x18 mm step screw",
+      "quantity": 2,
+      "partNumber": "19805573",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB4",
+      "name": "3x14 mm step screw",
+      "quantity": 10,
+      "partNumber": "50582",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB5",
+      "name": "3x22 mm screw pin",
+      "quantity": 4,
+      "partNumber": "19805755",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB6",
+      "name": "3 mm washer",
+      "quantity": 4,
+      "partNumber": "50586",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MB7",
+      "name": "Coil spring",
+      "quantity": 4,
+      "partNumber": "19805699",
+      "system": "suspension",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC1",
+      "name": "3x18 mm tapping screw",
+      "quantity": 2,
+      "partNumber": "19805575",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC2",
+      "name": "3x10 mm black screw",
+      "quantity": 1,
+      "partNumber": "19804159",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC3",
+      "name": "3x8 mm black tapping screw",
+      "quantity": 6,
+      "partNumber": "19805754",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC4",
+      "name": "2.6x10 mm tapping screw",
+      "quantity": 1,
+      "partNumber": "50575",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC5",
+      "name": "2.6x10 mm binding screw",
+      "quantity": 1,
+      "partNumber": "19804394",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC6",
+      "name": "2x10 mm screw",
+      "quantity": 2,
+      "partNumber": "19805868",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC7",
+      "name": "2x12 mm tapping screw",
+      "quantity": 4,
+      "partNumber": "19804709",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC8",
+      "name": "4 mm flange lock nut",
+      "quantity": 4,
+      "partNumber": "19805557",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC9",
+      "name": "2 mm washer",
+      "quantity": 2,
+      "partNumber": "19805758",
+      "system": "fasteners",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "MC10",
+      "name": "Large snap pin",
+      "quantity": 2,
+      "partNumber": "50197",
+      "system": "body-mounts",
+      "quantityBasis": "installed quantity from TT-02 assembly manual, including repeated references across A/B/C sections"
+    },
+    {
+      "reference": "accessory.nylon-band",
+      "name": "Nylon band",
+      "quantity": 4,
+      "partNumber": "50595",
+      "system": "accessories"
+    },
+    {
+      "reference": "accessory.double-sided-tape",
+      "name": "Heat-resistant double-sided tape",
+      "quantity": 2,
+      "partNumber": "50171",
+      "system": "accessories"
+    },
+    {
+      "reference": "accessory.sponge-tape",
+      "name": "Sponge tape",
+      "quantity": 1,
+      "partNumber": null,
+      "system": "accessories"
+    },
+    {
+      "reference": "accessory.grease",
+      "name": "Cera-Grease HG",
+      "quantity": 1,
+      "partNumber": "87099",
+      "system": "consumables"
+    }
+  ],
+  "stockSets": [
+    {
+      "name": "A Parts",
+      "partNumber": "51527",
+      "kitSheets": 2,
+      "references": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16"
+      ]
+    },
+    {
+      "name": "P Parts",
+      "partNumber": "51005",
+      "kitSheets": 1,
+      "references": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7"
+      ]
+    },
+    {
+      "name": "B Parts",
+      "partNumber": "51528",
+      "kitSheets": 2,
+      "references": [
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17"
+      ]
+    },
+    {
+      "name": "C Parts",
+      "partNumber": "51529",
+      "kitSheets": 1,
+      "references": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "note": "The manual supplies either the C3 or C6 rear axle according to product configuration; the unused alternative is a spare."
+    },
+    {
+      "name": "D Parts",
+      "partNumber": "51530",
+      "kitSheets": 1,
+      "references": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11",
+        "D12",
+        "D13"
+      ]
+    },
+    {
+      "name": "G Parts",
+      "partNumber": "51531",
+      "kitSheets": 2,
+      "references": [
+        "GB1",
+        "GB2",
+        "GB3",
+        "GB4",
+        "GB5",
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "assembledQuantities": {
+        "GB1": 2,
+        "GB2": 2,
+        "GB3": 1,
+        "GB4": 2,
+        "GB5": 1,
+        "G1": 2,
+        "G2": 4,
+        "G3": 8
+      },
+      "componentNames": {
+        "GB1": "Differential gear case",
+        "GB2": "Bevel pinion gear",
+        "GB3": "Spur gear stopper",
+        "GB4": "Ring gear",
+        "GB5": "70T spur gear",
+        "G1": "G sprue component 1",
+        "G2": "G sprue component 2",
+        "G3": "G sprue component 3"
+      }
+    }
+  ],
+  "sourceCoverage": {
+    "sourceObjects": 1,
+    "integratedRuntimeMesh": "Chassis_Integrated (chassis, suspension, steering, drivetrain and fused fragments)",
+    "wheelMeshes": 4,
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "notes": [
+      "Partial rerun 2026-12-29 (staging, not yet promoted): Motor, Battery, ESC, Receiver and Servo were separated from Chassis_Integrated by region (rc_split classify criteria) into their own render parts with pivots, .blend and .mesh files; renderParts 5 -> 10. Wheels, scale, wheelbase, pivots, profiles, gyro and steering are unchanged from the current asset.",
+      "Fragments fused to the bathtub chassis, wiring looms crossing regions, the blue centre shaft cover and steering linkage pieces outside the regions remain in Chassis_Integrated. Receiver/Servo are separated fragments of the front servo stack; the generated mesh contains no clean receiver/servo boxes.",
+      "The source does not contain a body shell. Body-specific shells vary across TT-02 product variants; shells stay outside the car manifest (BodyShells catalog).",
+      "The four wheel and tire profiles are reconstructed from the supplied model's measured axle centers and the stock 67 x 27 mm reference dimensions."
+    ],
+    "internalRenderParts": [
+      "Motor",
+      "Battery",
+      "ESC",
+      "Receiver",
+      "Servo"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tamiya TT-02 chassis product information",
+      "url": "https://www.tamiya.com/english/products/product_info_ex.html?absolutepage=7&cmdarticlesearch=1&genre_item=e_0111",
+      "facts": [
+        "battery on vehicle left",
+        "motor on vehicle right",
+        "shaft-driven 4WD"
+      ]
+    },
+    {
+      "name": "Tamiya item 58730 specification",
+      "url": "https://tamiya.com/english/products/58730/index.html",
+      "facts": [
+        "257 mm wheelbase",
+        "67 x 27 mm front and rear tires",
+        "8.27:1 gear ratio",
+        "Type 540 motor",
+        "ESC and battery/charger separately required"
+      ]
+    },
+    {
+      "name": "Tamiya 540-J motor item 53689",
+      "url": "https://www.tamiyausa.com/shop/electronics/rc-motor-27t-brushed-540-3/",
+      "facts": [
+        "7.2 V",
+        "14,500 rpm at 7.2 V (Tamiya USA specifies no-load RPM)",
+        "255 gf cm torque (about 0.025 Nm)",
+        "7.9 A"
+      ]
+    },
+    {
+      "name": "Tamiya TT-02 chassis assembly manual",
+      "url": "https://tamiya.com/cms/english/rc/rcmanual/tt02.pdf",
+      "facts": [
+        "part sprues and item codes",
+        "22T motor pinion",
+        "70T spur gear",
+        "mechanical assembly references"
+      ]
+    }
+  ],
+  "kitTools": [
+    {
+      "reference": "tool.set",
+      "name": "TT-02 tool set",
+      "quantity": 1,
+      "partNumber": "50038",
+      "includes": [
+        "box wrench",
+        "1.5 mm hex wrench",
+        "four spare MA6 grub screws"
+      ],
+      "geometryState": "not-installed"
+    }
+  ],
+  "inventoryCoverage": {
+    "basis": "Tamiya RCC TT-02 Chassis manual item 11053610, pages 22-23, plus Tamiya item 58730 dimensions and powertrain reference.",
+    "partsArrayMeaning": "Installed assemblies and individual serviceable components, including quantities, side/axle, stock item code and source/runtime geometry mapping.",
+    "hardwareArrayMeaning": "Every BB/MA/MB/MC bearing, screw, shaft, gear and spring listed for assembly, plus the supplied fasteners, tape, ties and grease.",
+    "stockSetMeaning": "Every A/P/B/C/D/G reference is emitted as an individual stockComponents record; the source mesh does not expose these molded pieces independently.",
+    "bodyShell": "The input has no body shell. The shell is variant-specific; it is absent from the source geometry and is not added as an invented mesh.",
+    "electronics": "Battery, ESC, receiver, steering servo and transmitter are represented as explicit installed simulation items; the base TT-02 kit requires these separately.",
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "sourceMeshCount": 1
+  },
+  "stockComponents": [
+    {
+      "reference": "A1",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A1",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A2",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A2",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A3",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A3",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A4",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A4",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A5",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A5",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A6",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A6",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A7",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A7",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A8",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A8",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A9",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A9",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A10",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A10",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A11",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A11",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A12",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A12",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A13",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A13",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A14",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A14",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A15",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A15",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "A16",
+      "sprue": "A Parts",
+      "spruePartNumber": "51527",
+      "name": "A Parts component A16",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P1",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P1",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P2",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P2",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P3",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P3",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P4",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P4",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P5",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P5",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P6",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P6",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "P7",
+      "sprue": "P Parts",
+      "spruePartNumber": "51005",
+      "name": "P Parts component P7",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B11",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B11",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B12",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B12",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B13",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B13",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B14",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B14",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B15",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B15",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B16",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B16",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "B17",
+      "sprue": "B Parts",
+      "spruePartNumber": "51528",
+      "name": "B Parts component B17",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C1",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C1",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C2",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C2",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C3",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C3",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C4",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C4",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C5",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C5",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "C6",
+      "sprue": "C Parts",
+      "spruePartNumber": "51529",
+      "name": "C Parts component C6",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D2",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D2",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D3",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D3",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D4",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D4",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D5",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D5",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D6",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D6",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D7",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D7",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D8",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D8",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D9",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D9",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D10",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D10",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D11",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D11",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D12",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D12",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "D13",
+      "sprue": "D Parts",
+      "spruePartNumber": "51530",
+      "name": "D Parts component D13",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Exact per-reference assembled quantity is not exposed by the fused model."
+    },
+    {
+      "reference": "GB1",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "Differential gear case",
+      "installedQuantity": 2,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "GB2",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "Bevel pinion gear",
+      "installedQuantity": 2,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "GB3",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "Spur gear stopper",
+      "installedQuantity": 1,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "GB4",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "Ring gear",
+      "installedQuantity": 2,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "GB5",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "70T spur gear",
+      "installedQuantity": 1,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "G1",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "G sprue component 1",
+      "installedQuantity": 2,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "G2",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "G sprue component 2",
+      "installedQuantity": 4,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "G3",
+      "sprue": "G Parts",
+      "spruePartNumber": "51531",
+      "name": "G sprue component 3",
+      "installedQuantity": 8,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Assembled quantity from the TT-02 manual G-parts legend."
+    },
+    {
+      "reference": "gyro",
+      "sprue": "Electronics",
+      "spruePartNumber": "gyro-generic",
+      "name": "drift gyro heading-hold (drift setup)",
+      "installedQuantity": 1,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued-no-separate-mesh",
+      "quantityNote": "Drift setup component consumed by the game physics (profiles.drift.gyro); no separate runtime mesh."
+    }
+  ]
+}

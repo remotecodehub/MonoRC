@@ -1,0 +1,516 @@
+{
+  "source": "/Users/weslley/Cars/2006-dodge-challenger-concept/source/2006.fbx",
+  "name": "DodgeChallengerConcept2006",
+  "objects_total": 166,
+  "polygons_total": 144485,
+  "removed": {
+    "interior": {
+      "objects": 64,
+      "polygons": 49932,
+      "names": [
+        "ARROW_RPM_DOT",
+        "ARROW_RPM_LIT",
+        "ARROW_SPEED_DOT",
+        "ARROW_SPEED_LIT",
+        "DOOR_L_HINGE",
+        "DOOR_L_INT_SUB0",
+        "DOOR_L_INT_SUB1",
+        "DOOR_L_INT_SUB2",
+        "DOOR_L_INT_SUB3",
+        "DOOR_L_INT_SUB4",
+        "DOOR_L_INT_SUB5",
+        "DOOR_R_HINGE",
+        "DOOR_R_INT_SUB0",
+        "DOOR_R_INT_SUB1",
+        "DOOR_R_INT_SUB2",
+        "DOOR_R_INT_SUB3",
+        "DOOR_R_INT_SUB4",
+        "GAUGES_CHROME",
+        "GAUGES_LIT",
+        "INT_BACKSEAT_SUB0",
+        "INT_BACKSEAT_SUB1",
+        "INT_BASE_SUB0",
+        "INT_BASE_SUB0__lr",
+        "INT_BASE_SUB1",
+        "INT_BASE_SUB2",
+        "INT_BASE_SUB3",
+        "INT_BASE_SUB3__lr",
+        "INT_BASE_SUB4",
+        "INT_BASE_SUB4__lr",
+        "INT_BASE_SUB5",
+        "INT_BASE_SUB6",
+        "INT_BASE_SUB6__lr",
+        "INT_BASE_SUB7",
+        "INT_BASE_SUB8",
+        "INT_BASE_SUB8__lr",
+        "INT_DASH_SUB0",
+        "INT_DASH_SUB1",
+        "INT_DASH_SUB2",
+        "INT_DASH_SUB3",
+        "INT_DASH_SUB4",
+        "INT_DASH_SUB5",
+        "INT_DASH_SUB6",
+        "INT_DASH_SUB6.001",
+        "INT_DASH_SUB7",
+        "INT_LIGHTS_SUB0",
+        "INT_MISC1_SUB0",
+        "INT_MISC1_SUB0.001",
+        "INT_MISC1_SUB1",
+        "INT_MISC1_SUB2",
+        "SEAT_L_SUB0",
+        "SEAT_L_SUB1",
+        "SEAT_L_SUB2",
+        "SEAT_L_SUB3",
+        "SEAT_R_SUB0",
+        "SEAT_R_SUB1",
+        "SEAT_R_SUB2",
+        "SEAT_R_SUB3",
+        "SEAT_R_SUB4",
+        "STEER_HR_SUB0",
+        "STEER_HR_SUB1",
+        "STEER_HR_SUB2",
+        "STEER_HR_SUB3",
+        "STEER_HR_SUB4",
+        "STEER_HR_SUB5"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 33,
+      "polygons": 60454,
+      "names": [
+        "BRAKE_C",
+        "CALIPER_LF_SUB0",
+        "CALIPER_LF_SUB1",
+        "CALIPER_LR_SUB0",
+        "CALIPER_LR_SUB1",
+        "CALIPER_RF_SUB0",
+        "CALIPER_RF_SUB1",
+        "CALIPER_RR_SUB0",
+        "CALIPER_RR_SUB1",
+        "RIM_LF_SUB0",
+        "RIM_LF_SUB1",
+        "RIM_LF_SUB2",
+        "RIM_LR_SUB0",
+        "RIM_LR_SUB1",
+        "RIM_LR_SUB2",
+        "RIM_RF_SUB0",
+        "RIM_RF_SUB1",
+        "RIM_RF_SUB2",
+        "RIM_RR_SUB0",
+        "RIM_RR_SUB1",
+        "RIM_RR_SUB2",
+        "ROTOR_LF",
+        "ROTOR_LR",
+        "ROTOR_RF",
+        "ROTOR_RR",
+        "TIRE_LF_SUB0",
+        "TIRE_LF_SUB1",
+        "TIRE_LR_SUB0",
+        "TIRE_LR_SUB1",
+        "TIRE_RF_SUB0",
+        "TIRE_RF_SUB1",
+        "TIRE_RR_SUB0",
+        "TIRE_RR_SUB1"
+      ]
+    },
+    "mechanical": {
+      "objects": 9,
+      "polygons": 1528,
+      "names": [
+        "ENGBAY",
+        "ENGBAY__lr",
+        "EXH_L_SUB0",
+        "EXH_L_SUB1",
+        "EXH_R_SUB0",
+        "EXH_R_SUB1",
+        "TRUNKBAY",
+        "UNDERBMP_F",
+        "UNDERBMP_R"
+      ]
+    }
+  },
+  "kept_objects": 60,
+  "kept_polygons": 32571,
+  "stripped_faces": {},
+  "source_frame": {
+    "widthAxis": "-x",
+    "frontAxis": "-y",
+    "upAxis": "+z"
+  },
+  "source_wheelbase": 2.9399535804096795,
+  "source_front_axle": 1.5175789894055052,
+  "source_rear_axle": -1.4223745910041743,
+  "source_ground": -0.005118288565427065,
+  "source_front_axle_y": -1.5175789894055052,
+  "source_rear_axle_y": 1.4223745910041743,
+  "source_ground_z": -0.005118288565427065,
+  "final_polygons": 22798,
+  "normalized_bounds": [
+    [
+      -0.34710022807121277,
+      0.34710025787353516
+    ],
+    [
+      -0.8181012868881226,
+      0.7639411687850952
+    ],
+    [
+      0.05964524671435356,
+      0.45923128724098206
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.6942004859447479,
+    "length": 1.5820424556732178,
+    "height": 0.3995860405266285
+  },
+  "atlas_materials": [
+    "CarPaint",
+    "CarPaint_Stripe",
+    "ext_plastic_blk",
+    "black",
+    "challenger_grille",
+    "Material.002",
+    "lights_chrome",
+    "Ext_Windowmask",
+    "gls_clear",
+    "ext_chrome",
+    "lights_red",
+    "mirror1",
+    "GLS_Window",
+    "GLS_Windscreen",
+    "Badging_CHROME",
+    "lights_orange",
+    "Under",
+    "Badging",
+    "iv_drawable_material",
+    "Plate"
+  ],
+  "runtime_vertices": 68394,
+  "runtime_triangles": 22798,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.33668723568320275,
+    "segmentHalfLengthNormalized": 0.45433399215340614,
+    "centerForwardOffsetNormalized": -0.027080059051513672,
+    "centerSideOffsetNormalized": 1.4901161193847656e-08,
+    "heightNormalized": 0.3995860405266285,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "texture_refresh": {
+    "force_load": {
+      "forced_loaded": [
+        {
+          "referenced": "carpet_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/carpet_d.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "referenced": "gauges_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/gauges_d.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "gauges_d.png",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/gauges_d.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "gauges_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/gauges_n.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "grille_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/grille_n.png",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "referenced": "leather_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/leather_d.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "referenced": "lights_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/lights_d.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "lights_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/lights_n.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "lights_orange.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/lights_orange.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "lights_red.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/lights_red.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "plastic_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/plastic_d.png",
+          "size": [
+            256,
+            256
+          ]
+        },
+        {
+          "referenced": "Plate_D.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/Plate_D.png",
+          "size": [
+            512,
+            270
+          ]
+        },
+        {
+          "referenced": "Plate_NM.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/Plate_NM.png",
+          "size": [
+            512,
+            270
+          ]
+        },
+        {
+          "referenced": "speaker_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/speaker_d.png",
+          "size": [
+            64,
+            64
+          ]
+        },
+        {
+          "referenced": "speaker_d.png",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/speaker_d.png",
+          "size": [
+            64,
+            64
+          ]
+        },
+        {
+          "referenced": "speaker_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/speaker_n.png",
+          "size": [
+            64,
+            64
+          ]
+        },
+        {
+          "referenced": "tire_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/tire_d.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "referenced": "tire_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/tire_n.png",
+          "size": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "referenced": "trim_d.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/trim_d.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "trim_d.dds.001",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/trim_d.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "trim_n.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/trim_n.png",
+          "size": [
+            512,
+            512
+          ]
+        },
+        {
+          "referenced": "UNDER_D.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/UNDER_D.png",
+          "size": [
+            1024,
+            512
+          ]
+        },
+        {
+          "referenced": "UNDER_N.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/UNDER_N.png",
+          "size": [
+            2048,
+            1024
+          ]
+        },
+        {
+          "referenced": "vp_dge_challenger_06_grill.dds",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/vp_dge_challenger_06_grill.png",
+          "size": [
+            128,
+            128
+          ]
+        },
+        {
+          "referenced": "vp_dge_challenger_06_grill.png",
+          "loaded": "/Users/weslley/Cars/2006-dodge-challenger-concept/textures/vp_dge_challenger_06_grill.png",
+          "size": [
+            128,
+            128
+          ]
+        }
+      ],
+      "still_missing": [
+        "black.dds",
+        "caliper_d.dds",
+        "carskin_d.dds",
+        "chassis_d.dds",
+        "chassis_n.dds",
+        "ext_d.dds",
+        "flat_nm.dds",
+        "gls_clear.dds",
+        "gls_windscreen.dds",
+        "int_d.dds",
+        "metal_detail.dds",
+        "metal_detail_1.dds",
+        "NULL.dds",
+        "Render Result",
+        "rim_d.dds",
+        "rotor_d.dds",
+        "rotor_n.dds",
+        "swatch_gray.dds"
+      ],
+      "indexed_files": 32
+    },
+    "atlas_origins": {
+      "CarPaint": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "CarPaint_Stripe": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "ext_plastic_blk": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "black": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "challenger_grille": {
+        "textureOrigin": "source-texture",
+        "textureImage": "vp_dge_challenger_06_grill.png.001"
+      },
+      "Material.002": {
+        "textureOrigin": "source-texture",
+        "textureImage": "vp_dge_challenger_06_grill.png.002"
+      },
+      "lights_chrome": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_d.png"
+      },
+      "Ext_Windowmask": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "gls_clear": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "ext_chrome": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "lights_red": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_red.png"
+      },
+      "mirror1": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "GLS_Window": {
+        "textureOrigin": "manual-reproduction",
+        "textureImage": null
+      },
+      "GLS_Windscreen": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Badging_CHROME": {
+        "textureOrigin": "source-texture",
+        "textureImage": "trim_d.png.001"
+      },
+      "lights_orange": {
+        "textureOrigin": "source-texture",
+        "textureImage": "lights_orange.png"
+      },
+      "Under": {
+        "textureOrigin": "source-texture",
+        "textureImage": "UNDER_D.png"
+      },
+      "Badging": {
+        "textureOrigin": "source-texture",
+        "textureImage": "trim_d.png"
+      },
+      "iv_drawable_material": {
+        "textureOrigin": "source-color",
+        "textureImage": null
+      },
+      "Plate": {
+        "textureOrigin": "source-texture",
+        "textureImage": "Plate_D.png"
+      }
+    },
+    "summary": {
+      "manual-reproduction": 3,
+      "source-color": 8,
+      "source-texture": 9
+    }
+  }
+}

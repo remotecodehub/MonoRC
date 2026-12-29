@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 2,
+  "kind": "bodyShell",
+  "id": "rx7-veilside-fortune",
+  "name": "Rx7VeilsideFortune",
+  "displayName": "1997 VeilSide Fortune Mazda RX-7 FD Tokyo Drift",
+  "title": "1997 VeilSide Fortune Mazda RX-7 FD Tokyo Drift",
+  "author": "VTDAT23",
+  "sourceUrl": "https://skfb.ly/pO76p",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+  "modified": true,
+  "attribution": {
+    "title": "1997 VeilSide Fortune Mazda RX-7 FD Tokyo Drift",
+    "author": "VTDAT23",
+    "sourceUrl": "https://skfb.ly/pO76p",
+    "license": "Creative Commons Attribution 4.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+    "modifiedBy": "Weslley",
+    "modification": "Wheels, brakes, interior and mechanical parts removed; shell resized/adapted to 1:10 RC. See Content/Assets/LICENSE."
+  },
+  "chassisBinding": null,
+  "files": {
+    "mesh": "Runtime/shell.mesh",
+    "texture": "Runtime/shell.png",
+    "manifest": "Runtime/shell.json",
+    "sourceBlend": "Source/Rx7VeilsideFortune_Shell.blend",
+    "extractionReport": "extraction-report.json"
+  },
+  "normalized": {
+    "wheelbase": 1.0,
+    "width": 0.7916190326213837,
+    "length": 1.6688851118087769,
+    "height": 0.47540196031332016,
+    "frontAxleY": 0.5,
+    "rearAxleY": -0.5,
+    "bounds": [
+      [
+        -0.39580923318862915,
+        0.3958097994327545
+      ],
+      [
+        -0.8526728749275208,
+        0.8162122368812561
+      ],
+      [
+        -0.039694808423519135,
+        0.435707151889801
+      ]
+    ]
+  },
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.38393523082137104,
+    "segmentHalfLengthNormalized": 0.4505073250830174,
+    "centerForwardOffsetNormalized": -0.018230319023132324,
+    "centerSideOffsetNormalized": 2.8312206268310547e-07,
+    "heightNormalized": 0.47540196031332016,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  },
+  "fit": {
+    "mountHeightM": 0.012,
+    "widthMarginM": 0.014,
+    "heightScale": 0.96,
+    "note": "Runtime scales longitudinally by car wheelbase, width to outer track + margin, height from the longitudinal scale; derived from each car manifest (wheelbaseM, wheel pivots, tire width). The shell is not referenced from car manifests."
+  },
+  "livery": {
+    "status": "unassigned",
+    "prepared": true,
+    "uvLayout": "Source UVs preserved inside material atlas tiles (see materials[].atlasTile); source blend keeps the original UV layout.",
+    "atlas": "Runtime/shell.png",
+    "atlasColumns": 8,
+    "atlasRows": 4,
+    "atlasTileSize": 256,
+    "materials": [
+      {
+        "name": "ext_glass_tint",
+        "atlasTile": [
+          0,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_indicator_glass",
+        "atlasTile": [
+          1,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_reflector",
+        "atlasTile": [
+          2,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_glossy_plastic",
+        "atlasTile": [
+          3,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_vs_grill",
+        "atlasTile": [
+          4,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_vs_nuts",
+        "atlasTile": [
+          5,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "mirror",
+        "atlasTile": [
+          6,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "paint_2",
+        "atlasTile": [
+          7,
+          0
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_vs_badging",
+        "atlasTile": [
+          0,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_rear-bolts",
+        "atlasTile": [
+          1,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_win_decal",
+        "atlasTile": [
+          2,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_door_lock",
+        "atlasTile": [
+          3,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_stanley",
+        "atlasTile": [
+          4,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_chrome_non_ao",
+        "atlasTile": [
+          5,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_wiper_area",
+        "atlasTile": [
+          6,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "plastics",
+        "atlasTile": [
+          7,
+          1
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_window_dots",
+        "atlasTile": [
+          0,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "paint",
+        "atlasTile": [
+          1,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "tailight",
+        "atlasTile": [
+          2,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_glass",
+        "atlasTile": [
+          3,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_vs_nuts_chrome",
+        "atlasTile": [
+          4,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_headlights_glass",
+        "atlasTile": [
+          5,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_reverse_lights",
+        "atlasTile": [
+          6,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "black",
+        "atlasTile": [
+          7,
+          2
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "headlight_L",
+        "atlasTile": [
+          0,
+          3
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "headlight_R",
+        "atlasTile": [
+          1,
+          3
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_smooth_plastic",
+        "atlasTile": [
+          2,
+          3
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_vs_headlights_chrome",
+        "atlasTile": [
+          3,
+          3
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_metal",
+        "atlasTile": [
+          4,
+          3
+        ],
+        "uvPreserved": true
+      },
+      {
+        "name": "ext_glass_rear_tinted",
+        "atlasTile": [
+          5,
+          3
+        ],
+        "uvPreserved": true
+      }
+    ],
+    "liveries": []
+  }
+}

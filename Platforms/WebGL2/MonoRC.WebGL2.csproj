@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RuntimeIdentifier>browser-wasm</RuntimeIdentifier>
+    <Nullable>enable</Nullable>
+    <WasmBuildNative>true</WasmBuildNative>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.Native" Version="$(MonoGameVersion)" />
+    <PackageReference Include="MonoGame.Runtime.Browser.WebGL2" Version="$(MonoGameVersion)" />
+  </ItemGroup>
+  <PropertyGroup>
+    <DefineConstants>$(DefineConstants);MONORC_WEB</DefineConstants>
+    <MonoGamePlatform>WebGL2</MonoGamePlatform>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Remove="wwwroot/Content/**/*" />
+    <Compile Include="../../Source/**/*.cs" />
+    <UpToDateCheckInput Include="../../Content/Assets/**/*" />
+  </ItemGroup>
+  <Import Project="../../Content/BuildContent.targets" />
+  <ItemGroup>
+    <EmbeddedResource Include="../../Source/Localization/Strings.resx" Link="Localization/Strings.resx" />
+    <EmbeddedResource Include="../../Source/Localization/Strings.pt-BR.resx" Link="Localization/Strings.pt-BR.resx" />
+  </ItemGroup>
+  <PropertyGroup>
+    <RootNamespace>MonoRC</RootNamespace>
+    <SatelliteResourceLanguages>pt-BR</SatelliteResourceLanguages>
+  </PropertyGroup>
+</Project>

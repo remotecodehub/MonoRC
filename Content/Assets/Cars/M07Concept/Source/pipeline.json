@@ -1,0 +1,190 @@
+{
+  "model": "Tamiya M-07 Concept",
+  "target_wheelbase_m": 0.225,
+  "source_forward_axis": "+Y",
+  "source_left_axis": "-X",
+  "source_right_axis": "+X",
+  "root_yaw_offset_degrees": 180,
+  "source_origin": [
+    0,
+    -0.0085,
+    0.00187
+  ],
+  "wheel_radius_m": 0.03,
+  "wheel_width_m": 0.024,
+  "rim_radius_m": 0.021,
+  "spokes": 6,
+  "wheels": [
+    {
+      "name": "Wheel_Front_Left",
+      "center": [
+        -0.047,
+        0.067,
+        0.022
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Front_Right",
+      "center": [
+        0.047,
+        0.067,
+        0.022
+      ],
+      "steer": true
+    },
+    {
+      "name": "Wheel_Rear_Left",
+      "center": [
+        -0.047,
+        -0.084,
+        0.022
+      ],
+      "steer": false
+    },
+    {
+      "name": "Wheel_Rear_Right",
+      "center": [
+        0.047,
+        -0.084,
+        0.022
+      ],
+      "steer": false
+    }
+  ],
+  "source_component_radius": 0.027,
+  "source_inner_x": 0.034,
+  "asset_name": "M07Concept",
+  "internal_parts": [
+    {
+      "name": "Motor",
+      "region": [
+        [
+          -0.025,
+          0.025
+        ],
+        [
+          0.025,
+          0.06
+        ],
+        [
+          0.01,
+          0.075
+        ]
+      ],
+      "pivot": [
+        0,
+        0.042,
+        0.035
+      ]
+    },
+    {
+      "name": "Servo",
+      "region": [
+        [
+          -0.03,
+          0.0
+        ],
+        [
+          0.0,
+          0.03
+        ],
+        [
+          0.01,
+          0.05
+        ]
+      ],
+      "pivot": [
+        -0.015,
+        0.015,
+        0.03
+      ]
+    },
+    {
+      "name": "ESC",
+      "region": [
+        [
+          0.0,
+          0.035
+        ],
+        [
+          -0.01,
+          0.025
+        ],
+        [
+          0.01,
+          0.05
+        ]
+      ],
+      "pivot": [
+        0.017,
+        0.007,
+        0.03
+      ]
+    },
+    {
+      "name": "Receiver",
+      "region": [
+        [
+          -0.035,
+          0.0
+        ],
+        [
+          -0.03,
+          0.0
+        ],
+        [
+          0.02,
+          0.055
+        ]
+      ],
+      "pivot": [
+        -0.017,
+        -0.015,
+        0.037
+      ]
+    },
+    {
+      "name": "Battery",
+      "region": [
+        [
+          -0.02,
+          0.02
+        ],
+        [
+          -0.055,
+          -0.01
+        ],
+        [
+          0.005,
+          0.04
+        ]
+      ],
+      "pivot": [
+        0,
+        -0.032,
+        0.022
+      ]
+    }
+  ],
+  "orientation_note": "Studio export front (foam bumper) at +X, length along X; staging copy baked to world and rotated +90 deg about Z so source forward is +Y, left -X, right +X, matching TT02/FlyingFish pipeline convention (root yaw 180). Wheelbase 225 mm (M) chosen: generated length/width ratio matches 332x164 mm at 225 better than 239.",
+  "collision": {
+    "type": "capsule",
+    "space": "game-local (front -Z, up +Y, origin at ground centre between the axles)",
+    "centerOffsetM": [
+      -0.000762,
+      0.080557,
+      -0.012665
+    ],
+    "halfExtentsM": [
+      0.087582,
+      0.080562,
+      0.162626
+    ],
+    "radiusM": 0.084955,
+    "segmentHalfLengthM": 0.077672,
+    "heightM": 0.161124,
+    "restitution": 0.25,
+    "source": "measured MRC1 render-mesh bounds"
+  }
+}

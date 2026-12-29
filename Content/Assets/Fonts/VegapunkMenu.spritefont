@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Graphics="Microsoft.Xna.Framework.Content.Pipeline.Graphics">
+  <Asset Type="Graphics:FontDescription">
+    <FontName>vegapunk-font/VegapunkFree-K7xJe.ttf</FontName>
+    <Size>56</Size>
+    <Spacing>0</Spacing>
+    <UseKerning>true</UseKerning>
+    <Style>Regular</Style>
+    <CharacterRegions>
+        <CharacterRegion><Start>&#32;</Start><End>&#32;</End></CharacterRegion>
+        <CharacterRegion><Start>&#48;</Start><End>&#57;</End></CharacterRegion>
+        <CharacterRegion><Start>&#65;</Start><End>&#90;</End></CharacterRegion>
+        <CharacterRegion><Start>&#97;</Start><End>&#122;</End></CharacterRegion>
+        <CharacterRegion><Start>&#192;</Start><End>&#214;</End></CharacterRegion>
+        <CharacterRegion><Start>&#216;</Start><End>&#246;</End></CharacterRegion>
+        <CharacterRegion><Start>&#248;</Start><End>&#255;</End></CharacterRegion>
+    </CharacterRegions>
+  </Asset>
+</XnaContent>

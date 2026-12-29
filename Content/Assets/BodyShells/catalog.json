@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "bodyShellCatalog",
+  "defaultShellId": "audi90-quattro-imsa-gto",
+  "note": "Shells are catalogued from their own manifests (Runtime/shell.json, schema v2). No shell is referenced from a car/chassis manifest and none binds to a chassis; fit is adapted at runtime per car. Order is the B-key cycle order.",
+  "shells": [
+    {
+      "id": "audi90-quattro-imsa-gto",
+      "name": "Audi90QuattroImsaGto",
+      "displayName": "1989 Audi 90 quattro IMSA GTO",
+      "root": "BodyShells/Audi90QuattroImsaGto/Runtime/",
+      "manifest": "BodyShells/Audi90QuattroImsaGto/Runtime/shell.json"
+    },
+    {
+      "id": "rx7-veilside-fortune",
+      "name": "Rx7VeilsideFortune",
+      "displayName": "1997 VeilSide Fortune Mazda RX-7 FD Tokyo Drift",
+      "root": "BodyShells/Rx7VeilsideFortune/Runtime/",
+      "manifest": "BodyShells/Rx7VeilsideFortune/Runtime/shell.json"
+    },
+    {
+      "id": "bmw-e34-stance",
+      "name": "BmwE34Stance",
+      "displayName": "BMW E34 [stance style]",
+      "root": "BodyShells/BmwE34Stance/Runtime/",
+      "manifest": "BodyShells/BmwE34Stance/Runtime/shell.json"
+    },
+    {
+      "id": "dodge-challenger-concept2006",
+      "name": "DodgeChallengerConcept2006",
+      "displayName": "2006 | Dodge Challenger Concept",
+      "root": "BodyShells/DodgeChallengerConcept2006/Runtime/",
+      "manifest": "BodyShells/DodgeChallengerConcept2006/Runtime/shell.json"
+    },
+    {
+      "id": "ford-torino500-station-wagon1971",
+      "name": "FordTorino500StationWagon1971",
+      "displayName": "Ford Torino 500 Station Wagon 1971",
+      "root": "BodyShells/FordTorino500StationWagon1971/Runtime/",
+      "manifest": "BodyShells/FordTorino500StationWagon1971/Runtime/shell.json"
+    },
+    {
+      "id": "honda-civic-type-r-fk8",
+      "name": "HondaCivicTypeRFk8",
+      "displayName": "Honda Civic Type R FK8",
+      "root": "BodyShells/HondaCivicTypeRFk8/Runtime/",
+      "manifest": "BodyShells/HondaCivicTypeRFk8/Runtime/shell.json"
+    },
+    {
+      "id": "toyota-ae86-black-limited-kouki",
+      "name": "ToyotaAe86BlackLimitedKouki",
+      "displayName": "Toyota AE86 Black Limited Kouki",
+      "root": "BodyShells/ToyotaAe86BlackLimitedKouki/Runtime/",
+      "manifest": "BodyShells/ToyotaAe86BlackLimitedKouki/Runtime/shell.json"
+    },
+    {
+      "id": "toyota-gr-yaris-rally-wrc",
+      "name": "ToyotaGrYarisRallyWrc",
+      "displayName": "Toyota GR Yaris Rally WRC | www.vecarz.com",
+      "root": "BodyShells/ToyotaGrYarisRallyWrc/Runtime/",
+      "manifest": "BodyShells/ToyotaGrYarisRallyWrc/Runtime/shell.json"
+    }
+  ]
+}

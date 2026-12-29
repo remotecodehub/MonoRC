@@ -5,7 +5,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace MonoRC.Scenes;
 
-/// <summary>Static geometry produced by Tools/AssetPipeline (MRC1).</summary>
+/// <summary>Static geometry produced by MonoGame RC skills (MRC1).</summary>
 internal sealed class StaticMesh : IDisposable
 {
     private readonly VertexBuffer _vertices;
@@ -33,15 +33,17 @@ internal sealed class StaticMesh : IDisposable
             indices[i] = checked((int)reader.ReadUInt32());
 
         _vertices = new VertexBuffer(device, VertexPositionNormalTexture.VertexDeclaration,
-            vertexCount, BufferUsage.WriteOnly);
-        _vertices.SetData(vertices);
-        _indices = new IndexBuffer(device, IndexElementSize.ThirtyTwoBits, indexCount, BufferUsage.WriteOnly);
-        _indices.SetData(indices);
+            Math.Max(1, vertexCount), BufferUsage.WriteOnly);
+        if (vertexCount > 0) _vertices.SetData(vertices);
+        _indices = new IndexBuffer(device, IndexElementSize.ThirtyTwoBits,
+            Math.Max(1, indexCount), BufferUsage.WriteOnly);
+        if (indexCount > 0) _indices.SetData(indices);
         _triangles = indexCount / 3;
     }
 
     public void Draw(GraphicsDevice device)
     {
+        if (_triangles == 0) return;
         device.SetVertexBuffer(_vertices);
         device.Indices = _indices;
         device.DrawIndexedPrimitives(PrimitiveType.TriangleList, 0, 0, _triangles);

@@ -1,0 +1,109 @@
+{
+  "source": "/Users/weslley/Cars/toyota-gr-yaris-rally-wrc-wwwvecarzcom/source/wrc_toyota_gr_yaris_rally1.glb",
+  "name": "ToyotaGrYarisRallyWrc",
+  "objects_total": 35,
+  "polygons_total": 231452,
+  "removed": {
+    "non_shell": {
+      "objects": 1,
+      "polygons": 80,
+      "names": [
+        "Icosphere"
+      ]
+    },
+    "interior": {
+      "objects": 10,
+      "polygons": 74460,
+      "names": [
+        "Object_8",
+        "Object_20",
+        "Object_30",
+        "Object_31",
+        "Object_32",
+        "Object_35",
+        "Object_36",
+        "Object_40",
+        "Object_41",
+        "Object_44"
+      ]
+    },
+    "mechanical": {
+      "objects": 1,
+      "polygons": 10178,
+      "names": [
+        "Object_12"
+      ]
+    },
+    "wheels_brakes": {
+      "objects": 4,
+      "polygons": 33092,
+      "names": [
+        "Object_46",
+        "Object_48",
+        "Object_50",
+        "Object_52"
+      ]
+    }
+  },
+  "kept_objects": 19,
+  "kept_polygons": 113642,
+  "stripped_faces": {},
+  "source_frame": {
+    "widthAxis": "+x",
+    "frontAxis": "+y",
+    "upAxis": "+z"
+  },
+  "geometric_wheels": [
+    "Object_46",
+    "Object_48",
+    "Object_50",
+    "Object_52"
+  ],
+  "source_wheelbase": 2.5446001286488826,
+  "source_front_axle": 1.5626278769420352,
+  "source_rear_axle": -0.9819722517068475,
+  "source_ground": -0.18820911645889282,
+  "source_front_axle_y": 1.5626278769420352,
+  "source_rear_axle_y": -0.9819722517068475,
+  "source_ground_z": -0.18820911645889282,
+  "final_polygons": 45455,
+  "normalized_bounds": [
+    [
+      -0.38153794407844543,
+      0.3785243034362793
+    ],
+    [
+      -0.7261748313903809,
+      0.8079783916473389
+    ],
+    [
+      0.03819942846894264,
+      0.5752511024475098
+    ]
+  ],
+  "normalized_dimensions": {
+    "width": 0.7600622475147247,
+    "length": 1.5341532230377197,
+    "height": 0.5370516739785671
+  },
+  "atlas_materials": [
+    "yaris_rally1_23_external_car_paint",
+    "yaris_rally1_23_external",
+    "yaris_rally1_23_external_dynamic",
+    "yaris_rally1_23_mat_carbon",
+    "yaris_rally1_23_external_transparent"
+  ],
+  "runtime_vertices": 136365,
+  "runtime_triangles": 45455,
+  "collision": {
+    "type": "capsule",
+    "space": "normalized shell (wheelbase = 1, front +Y, ground z=0)",
+    "radiusNormalized": 0.3686301900446415,
+    "segmentHalfLengthNormalized": 0.3984464214742184,
+    "centerForwardOffsetNormalized": 0.040901780128479004,
+    "centerSideOffsetNormalized": -0.0015068203210830688,
+    "heightNormalized": 0.5370516739785671,
+    "restitution": 0.25,
+    "source": "measured normalized shell bounds"
+  }
+}

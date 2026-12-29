@@ -1,0 +1,927 @@
+{
+  "schemaVersion": 2,
+  "model": {
+    "manufacturer": "HSP",
+    "platform": "94123 Flying Fish",
+    "name": "HSP 94123 Flying Fish 1:10 stock RTR chassis",
+    "configuration": "ready-to-run stock brushed drift chassis (purple anodized upper deck, gold wheels)",
+    "baseKit": {
+      "itemNumber": "94123",
+      "name": "HSP Flying Fish 1:10 4WD Electric Drift RTR"
+    },
+    "referenceVariant": {
+      "itemNumber": "94123",
+      "name": "Flying Fish brushed RTR (purple/gold)",
+      "purpose": "260 mm wheelbase, 65 x 26 mm drift tires, stock RTR electronics"
+    },
+    "realProductNote": "Stock RTR: RC540 brushed motor, SP03018 ESC, 7.2V 2000mAh NiMH stick battery, 6kg steering servo and 2.4GHz radio included. Bare rolling chassis without body shell in the source model."
+  },
+  "orientation": {
+    "sourceForward": "+Y",
+    "sourceLeft": "-X",
+    "sourceRight": "+X",
+    "sourceUp": "+Z",
+    "gameForward": "+Z",
+    "gameLeft": "+X",
+    "gameRight": "-X",
+    "sourceToGameVertexAxes": [
+      "+X",
+      "+Z",
+      "-Y"
+    ],
+    "vehicleRootYawOffsetDegrees": 180,
+    "evidence": "Downloaded Studio mesh had front foam bumper at -Y; staging copy rotated 180 degrees about Z so source forward is +Y, vehicle left -X (battery side) and right +X (motor/ESC/servo side), matching the TT02 pipeline convention and MonoRC root yaw 180."
+  },
+  "dimensions": {
+    "wheelbaseM": 0.26,
+    "tireDiameterM": 0.065,
+    "tireWidthM": 0.026,
+    "wheelRadiusM": 0.0325,
+    "renderedWheelRadiusM": 0.0325,
+    "renderedWheelWidthM": 0.026,
+    "wheelbaseSourceUnits": 0.704,
+    "sourceToScaleFactor": 0.3693181818181819
+  },
+  "powertrain": {
+    "driveType": "shaft-driven 4WD",
+    "motor": {
+      "name": "RC540 brushed motor",
+      "partNumber": "RC540",
+      "quantity": 1,
+      "turns": 27,
+      "nominalVoltageV": 7.2,
+      "noLoadRpm": 15000,
+      "maximumTorqueAtVoltageV": 7.2,
+      "currentAtMaximumTorqueA": 7.9,
+      "positionSide": "right",
+      "maximumTorqueNm": 0.025
+    },
+    "battery": {
+      "name": "7.2V 2000mAh NiMH stick pack",
+      "quantity": 1,
+      "nominalVoltageV": 7.2,
+      "positionSide": "left",
+      "includedInBaseKit": true,
+      "simulationInstalled": true
+    },
+    "gearing": {
+      "pinionTeeth": 17,
+      "spurTeeth": 64,
+      "internalReduction": 1.73,
+      "overallRatio": 6.52,
+      "ratioDerivation": "stock overall ratio 6.52:1 (pinion/spur/internal split recorded as nominal equivalent)"
+    },
+    "speedCalculation": {
+      "formula": "(motorNoLoadRpm / 60 / overallRatio) * PI * tireDiameterM",
+      "basis": "Theoretical unloaded speed using nominal RC540-class 15000 rpm at 7.2V and stock 6.52:1 overall ratio; verify against measured motor data",
+      "theoreticalNoLoadMps": 7.8299,
+      "theoreticalNoLoadKph": 28.1876,
+      "loadedVehicleSpeedIsLower": true
+    }
+  },
+  "controls": {
+    "accelerate": [
+      "W",
+      "Up"
+    ],
+    "brake": [
+      "S",
+      "Down"
+    ],
+    "reverse": [
+      "X"
+    ],
+    "steerLeft": [
+      "Left"
+    ],
+    "steerRight": [
+      "Right"
+    ],
+    "selectOnroad": [
+      "O"
+    ],
+    "selectDrift": [
+      "D"
+    ],
+    "cycleDrivingCamera": [
+      "C"
+    ],
+    "pausePreview": [
+      "Space"
+    ],
+    "resetPreview": [
+      "R"
+    ],
+    "drivingCameras": [
+      "Follow Person",
+      "First Person"
+    ],
+    "autoPreviewResumeIdleSeconds": 10
+  },
+  "profiles": {
+    "default": "drift",
+    "onroad": {
+      "name": "Onroad",
+      "maxSpeedFactor": 0.45,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.4,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.8,
+      "maxSteeringDegrees": 25,
+      "steeringRateDegreesPerSecond": 28,
+      "steeringReturnDegreesPerSecond": 36,
+      "lateralGripMps2": 5.2,
+      "driftSlipRatio": 0.0,
+      "yawAssist": 0.0,
+      "rearSlipSpeedThresholdMps": 0.0,
+      "rearSlipMaxAngleDegrees": 0.0,
+      "rearSlipOscillationHz": 0.0,
+      "rearSlipDampingRatio": 1.0,
+      "rearSlipBehavior": "No rear slip; front axle responds to steering input.",
+      "gyro": {
+        "enabled": false,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0,
+        "maxCorrectionDegrees": 0,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0,
+        "yawRateDamping": 0
+      },
+      "tires": {
+        "name": "stock onroad tires",
+        "frontGripCoefficient": 1.0,
+        "rearGripCoefficient": 1.0
+      },
+      "steeringSpeedReferenceMps": 1.4,
+      "steeringSpeedSensitivity": 0.38,
+      "courseRateResponseDegreesPerSecond2": 65,
+      "steeringReversalRateDegreesPerSecond": 72,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 230,
+      "rearSlipReversalRateMultiplier": 1
+    },
+    "drift": {
+      "name": "Drift",
+      "maxSpeedFactor": 0.5,
+      "reverseSpeedFactor": 0.16,
+      "accelerationMps2": 1.5,
+      "brakingMps2": 3.5,
+      "coastDecelerationMps2": 0.65,
+      "maxSteeringDegrees": 29,
+      "steeringRateDegreesPerSecond": 36,
+      "steeringReturnDegreesPerSecond": 34,
+      "lateralGripMps2": 6.2,
+      "driftSlipRatio": 0.38,
+      "yawAssist": 0.12,
+      "rearSlipSpeedThresholdMps": 1.5,
+      "rearSlipMaxAngleDegrees": 28.0,
+      "rearSlipOscillationHz": 1.7,
+      "rearSlipDampingRatio": 0.48,
+      "rearSlipBehavior": "Speed-scaled underdamped rear slip; the front axle follows steering input and countersteer balances the travel line.",
+      "countersteerRule": {
+        "rearSlipDirection": "The rear axle swings toward one side as speed and slip increase.",
+        "frontCountersteer": "The front wheels pull toward the opposite side of rear slip.",
+        "countersteerResistanceMultiplier": 1.5,
+        "playerAcceptance": "When the player steers into the direction indicated by the front wheels, sustain and shape a smooth, visually pleasing drift instead of snapping the chassis.",
+        "balance": "Use front steering to balance the rear slip and keep the travel line readable."
+      },
+      "gyro": {
+        "enabled": true,
+        "model": "generic RC drift gyro (heading-hold, simulation setup)",
+        "gain": 0.9,
+        "maxCorrectionDegrees": 28,
+        "correctionRateDegreesPerSecond": 240,
+        "headingHold": 0.65,
+        "yawRateDamping": 0.55,
+        "behavior": "Gyro reads yaw rate/slip angle and counter-steers the front wheels opposite the rear slip so they point along the travel direction while the nose stays angled into the turn; heading and course rotate together at the held drift angle, summed with driver input and capped by maxCorrectionDegrees."
+      },
+      "tires": {
+        "name": "hard-compound drift tires (simulation setup)",
+        "frontGripCoefficient": 0.88,
+        "rearGripCoefficient": 0.36,
+        "behavior": "Hard-compound drift tires: rear lateral grip reduced so the rear axle breaks away, front grip kept higher so steering/gyro correction retains authority."
+      },
+      "steeringSpeedReferenceMps": 1.5,
+      "steeringSpeedSensitivity": 0.38,
+      "courseRateResponseDegreesPerSecond2": 60,
+      "steeringReversalRateDegreesPerSecond": 92,
+      "steeringInputExponent": 1.15,
+      "courseRateReversalResponseDegreesPerSecond2": 255,
+      "rearSlipReversalRateMultiplier": 2.2
+    }
+  },
+  "parts": [
+    {
+      "id": "chassis.lower-deck",
+      "name": "Lower tub chassis",
+      "quantity": 1,
+      "partNumber": "94123-chassis",
+      "system": "chassis",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-chassis"
+      ]
+    },
+    {
+      "id": "chassis.upper-deck",
+      "name": "Purple anodized aluminium upper deck",
+      "quantity": 1,
+      "partNumber": "94123-upper-deck",
+      "system": "chassis",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-upper-deck"
+      ]
+    },
+    {
+      "id": "chassis.front-bumper",
+      "name": "Foam front bumper",
+      "quantity": 1,
+      "partNumber": "94123-bumper",
+      "system": "chassis",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-bumper"
+      ]
+    },
+    {
+      "id": "chassis.body-posts",
+      "name": "Body posts with clips",
+      "quantity": 4,
+      "partNumber": "94123-body-post",
+      "system": "chassis",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-body-post"
+      ]
+    },
+    {
+      "id": "chassis.shock-towers",
+      "name": "Front and rear shock towers",
+      "quantity": 2,
+      "partNumber": "94123-shock-tower",
+      "system": "suspension",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-shock-tower"
+      ]
+    },
+    {
+      "id": "suspension.arms",
+      "name": "Suspension arms",
+      "quantity": 4,
+      "partNumber": "94123-arm",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-arm"
+      ]
+    },
+    {
+      "id": "suspension.shocks",
+      "name": "Oil shock absorbers with aluminium caps",
+      "quantity": 4,
+      "partNumber": "94123-shock",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-shock"
+      ]
+    },
+    {
+      "id": "suspension.knuckles",
+      "name": "Steering knuckles and hub carriers",
+      "quantity": 4,
+      "partNumber": "94123-knuckle",
+      "system": "suspension",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-knuckle"
+      ]
+    },
+    {
+      "id": "steering.tie-rods",
+      "name": "Steering tie rods and linkage",
+      "quantity": 1,
+      "partNumber": "94123-tie-rod",
+      "system": "steering",
+      "side": "front",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-tie-rod"
+      ]
+    },
+    {
+      "id": "drivetrain.centre-shaft",
+      "name": "Aluminium centre driveshaft",
+      "quantity": 1,
+      "partNumber": "94123-centre-shaft",
+      "system": "drivetrain",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-centre-shaft"
+      ]
+    },
+    {
+      "id": "drivetrain.differentials",
+      "name": "Front and rear gear differentials",
+      "quantity": 2,
+      "partNumber": "94123-diff",
+      "system": "drivetrain",
+      "side": "front/rear",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-diff"
+      ]
+    },
+    {
+      "id": "drivetrain.dogbones",
+      "name": "Steel dogbone driveshafts",
+      "quantity": 4,
+      "partNumber": "94123-dogbone",
+      "system": "drivetrain",
+      "side": "left/right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-dogbone"
+      ]
+    },
+    {
+      "id": "drivetrain.spur-pinion",
+      "name": "Spur gear and motor pinion (6.52:1 overall)",
+      "quantity": 1,
+      "partNumber": "94123-gear",
+      "system": "drivetrain",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-gear"
+      ]
+    },
+    {
+      "id": "wheels.gold",
+      "name": "Gold 5-spoke wheels with chrome lip",
+      "quantity": 4,
+      "partNumber": "94123-wheel",
+      "system": "wheels",
+      "side": "left/right",
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "94123-wheel"
+      ]
+    },
+    {
+      "id": "wheels.tires",
+      "name": "Drift tires 65 x 26 mm",
+      "quantity": 4,
+      "partNumber": "94123-tire",
+      "system": "wheels",
+      "side": "left/right",
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "94123-tire"
+      ]
+    },
+    {
+      "id": "electronics.motor",
+      "name": "RC540 brushed motor",
+      "quantity": 1,
+      "partNumber": "RC540",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "Motor",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "RC540"
+      ]
+    },
+    {
+      "id": "electronics.esc",
+      "name": "SP03018 electronic speed controller with heatsink",
+      "quantity": 1,
+      "partNumber": "SP03018",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "ESC",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "SP03018"
+      ]
+    },
+    {
+      "id": "electronics.receiver",
+      "name": "2.4GHz receiver",
+      "quantity": 1,
+      "partNumber": "94123-receiver",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Receiver",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "94123-receiver"
+      ]
+    },
+    {
+      "id": "electronics.servo",
+      "name": "6kg steering servo",
+      "quantity": 1,
+      "partNumber": "94123-servo",
+      "system": "electronics",
+      "side": "right",
+      "sourceObject": "Servo",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "94123-servo"
+      ]
+    },
+    {
+      "id": "electronics.battery",
+      "name": "7.2V 2000mAh NiMH stick battery",
+      "quantity": 1,
+      "partNumber": "94123-battery",
+      "system": "electronics",
+      "side": "left",
+      "sourceObject": "Battery",
+      "geometryState": "separate-runtime-mesh",
+      "stockReferences": [
+        "94123-battery"
+      ]
+    },
+    {
+      "id": "electronics.radio",
+      "name": "2.4GHz transmitter (not in chassis geometry)",
+      "quantity": 1,
+      "partNumber": "94123-radio",
+      "system": "electronics",
+      "side": "external",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "not-in-source-geometry",
+      "stockReferences": [
+        "94123-radio"
+      ]
+    },
+    {
+      "id": "chassis.battery-strap",
+      "name": "Battery strap / retainer",
+      "quantity": 1,
+      "partNumber": "94123-battery-strap",
+      "system": "chassis",
+      "side": "left",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-battery-strap"
+      ]
+    },
+    {
+      "id": "chassis.motor-mount",
+      "name": "Motor mount",
+      "quantity": 1,
+      "partNumber": "94123-motor-mount",
+      "system": "chassis",
+      "side": "right",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated",
+      "stockReferences": [
+        "94123-motor-mount"
+      ]
+    },
+    {
+      "id": "electronics.gyro",
+      "name": "Drift gyro, heading-hold (drift setup)",
+      "quantity": 1,
+      "partNumber": "gyro-generic",
+      "system": "electronics",
+      "side": "center",
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued",
+      "stockReferences": [
+        "gyro"
+      ]
+    }
+  ],
+  "hardware": [
+    {
+      "reference": "HW1",
+      "name": "Wheel nuts (blue anodized)",
+      "quantity": 4,
+      "partNumber": "94123-wheel-nut",
+      "system": "wheels"
+    },
+    {
+      "reference": "HW2",
+      "name": "Body clips",
+      "quantity": 4,
+      "partNumber": "94123-body-clip",
+      "system": "chassis"
+    },
+    {
+      "reference": "HW3",
+      "name": "Ball bearings",
+      "quantity": 8,
+      "partNumber": "94123-bearing",
+      "system": "drivetrain"
+    },
+    {
+      "reference": "HW4",
+      "name": "Phillips screws (assorted)",
+      "quantity": 40,
+      "partNumber": "94123-screw",
+      "system": "hardware"
+    },
+    {
+      "reference": "HW5",
+      "name": "Shock springs",
+      "quantity": 4,
+      "partNumber": "94123-spring",
+      "system": "suspension"
+    },
+    {
+      "reference": "HW6",
+      "name": "Tamiya battery connector",
+      "quantity": 1,
+      "partNumber": "94123-tamiya-plug",
+      "system": "electronics"
+    }
+  ],
+  "stockSets": [
+    {
+      "name": "Chassis parts",
+      "partNumber": "94123-chassis-set",
+      "kitSheets": 1,
+      "references": [
+        "lower-deck",
+        "upper-deck",
+        "front-bumper",
+        "body-posts",
+        "battery-strap",
+        "motor-mount"
+      ]
+    },
+    {
+      "name": "Suspension parts",
+      "partNumber": "94123-suspension-set",
+      "kitSheets": 1,
+      "references": [
+        "shock-towers",
+        "arms",
+        "shocks",
+        "knuckles"
+      ]
+    },
+    {
+      "name": "Drivetrain parts",
+      "partNumber": "94123-drivetrain-set",
+      "kitSheets": 1,
+      "references": [
+        "centre-shaft",
+        "differentials",
+        "dogbones",
+        "spur-pinion"
+      ]
+    },
+    {
+      "name": "Electronics",
+      "partNumber": "94123-electronics-set",
+      "kitSheets": 1,
+      "references": [
+        "motor",
+        "esc",
+        "receiver",
+        "servo",
+        "battery",
+        "radio"
+      ]
+    },
+    {
+      "name": "Wheels and tires",
+      "partNumber": "94123-wheel-set",
+      "kitSheets": 1,
+      "references": [
+        "gold-wheels",
+        "drift-tires"
+      ]
+    }
+  ],
+  "sourceCoverage": {
+    "sourceObjects": 1,
+    "integratedRuntimeMesh": "Chassis_Integrated",
+    "wheelMeshes": 4,
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "notes": [
+      "Source is one fused high-density mesh (15.2M polygons). Wheels are separated by component envelope and reconstructed as concentric profiles for animation, as in TT02.",
+      "Internal electronics (Motor, ESC, Receiver, Servo, Battery) are extracted by connected-component region classification in source-local coordinates; fragments that remain fused to chassis plates stay in Chassis_Integrated and are documented as integrated.",
+      "No body shell in source."
+    ]
+  },
+  "sources": [
+    {
+      "name": "HSP 94123 Flying Fish stock RTR specification",
+      "url": "",
+      "facts": [
+        "360x200x112 mm",
+        "260 mm wheelbase",
+        "195 mm track",
+        "65x26 mm drift wheels",
+        "RC540 brushed motor",
+        "SP03018 ESC",
+        "7.2V 2000mAh NiMH stick",
+        "6kg steering servo",
+        "2.4GHz radio",
+        "6.52:1 overall ratio",
+        "aluminium centre driveshaft",
+        "oil shocks with aluminium caps",
+        "foam front bumper",
+        "purple anodized upper deck",
+        "gold 5-spoke wheels"
+      ]
+    },
+    {
+      "name": "TRELLIS Studio generation 855ccb7a (Hi3D 1536)",
+      "url": "",
+      "facts": [
+        "single fused mesh",
+        "15.2M polygons",
+        "front bumper originally -Y, rotated 180 deg in staging"
+      ]
+    }
+  ],
+  "kitTools": [
+    {
+      "reference": "tool.set",
+      "name": "Cross wrench / hex tools (RTR box)",
+      "quantity": 1,
+      "partNumber": "94123-tools",
+      "includes": [
+        "cross wrench"
+      ],
+      "geometryState": "not-installed"
+    }
+  ],
+  "inventoryCoverage": {
+    "basis": "HSP 94123 Flying Fish stock RTR specification (brushed purple/gold variant): 360x200x112 mm, 260 mm wheelbase, 195 mm track, 65x26 mm wheels, RC540 motor, SP03018 ESC, 7.2V 2000mAh NiMH, 6kg servo, 2.4GHz radio, 6.52:1 overall ratio.",
+    "partsArrayMeaning": "Installed stock RTR assemblies and serviceable components, including quantities, side/axle, stock reference and source/runtime geometry mapping.",
+    "hardwareArrayMeaning": "Fasteners and small hardware groups visible/catalogued for the stock RTR.",
+    "stockSetMeaning": "Spare-part groups for the 94123; internal electronics are extracted as separate runtime meshes where the source geometry allows.",
+    "bodyShell": "Source is a bare rolling chassis without body shell; no shell invented.",
+    "electronics": "Motor, ESC, receiver, servo and battery are extracted from the fused source mesh by connected-component region classification and exported as separate runtime meshes; see geometryState per part.",
+    "physicalPartCountIsNotConnectedIslandCount": true,
+    "sourceMeshCount": 1
+  },
+  "stockComponents": [
+    {
+      "reference": "lower-deck",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "lower deck",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "upper-deck",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "upper deck",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "front-bumper",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "front bumper",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "body-posts",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "body posts",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "battery-strap",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "battery strap",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "motor-mount",
+      "sprue": "Chassis parts",
+      "spruePartNumber": "94123-chassis-set",
+      "name": "motor mount",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "shock-towers",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "94123-suspension-set",
+      "name": "shock towers",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "arms",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "94123-suspension-set",
+      "name": "arms",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "shocks",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "94123-suspension-set",
+      "name": "shocks",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "knuckles",
+      "sprue": "Suspension parts",
+      "spruePartNumber": "94123-suspension-set",
+      "name": "knuckles",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "centre-shaft",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "94123-drivetrain-set",
+      "name": "centre shaft",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "differentials",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "94123-drivetrain-set",
+      "name": "differentials",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "dogbones",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "94123-drivetrain-set",
+      "name": "dogbones",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "spur-pinion",
+      "sprue": "Drivetrain parts",
+      "spruePartNumber": "94123-drivetrain-set",
+      "name": "spur pinion",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "motor",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "motor",
+      "installedQuantity": null,
+      "sourceObject": "Motor",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "esc",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "esc",
+      "installedQuantity": null,
+      "sourceObject": "ESC",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "receiver",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "receiver",
+      "installedQuantity": null,
+      "sourceObject": "Receiver",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "servo",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "servo",
+      "installedQuantity": null,
+      "sourceObject": "Servo",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "battery",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "battery",
+      "installedQuantity": null,
+      "sourceObject": "Battery",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "radio",
+      "sprue": "Electronics",
+      "spruePartNumber": "94123-electronics-set",
+      "name": "radio",
+      "installedQuantity": null,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "integrated-in-fused-source-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "gold-wheels",
+      "sprue": "Wheels and tires",
+      "spruePartNumber": "94123-wheel-set",
+      "name": "gold wheels",
+      "installedQuantity": null,
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "drift-tires",
+      "sprue": "Wheels and tires",
+      "spruePartNumber": "94123-wheel-set",
+      "name": "drift tires",
+      "installedQuantity": null,
+      "sourceObject": "Wheel_Front_Left",
+      "geometryState": "separate-runtime-mesh",
+      "quantityNote": "Catalogued from stock RTR specification; exact molded-piece quantity not exposed by fused source mesh."
+    },
+    {
+      "reference": "gyro",
+      "sprue": "Electronics",
+      "spruePartNumber": "gyro-generic",
+      "name": "drift gyro heading-hold (drift setup)",
+      "installedQuantity": 1,
+      "sourceObject": "Chassis_Integrated",
+      "geometryState": "catalogued-no-separate-mesh",
+      "quantityNote": "Drift setup component consumed by the game physics (profiles.drift.gyro); no separate runtime mesh."
+    }
+  ]
+}
